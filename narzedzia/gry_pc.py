@@ -149,13 +149,24 @@ def sprawdz(gra: dict) -> list[str]:
             bledy.append(f"{gra['slug']}: trailer potrzebuje pola mp4 albo youtube")
         if not tr.get("plakat"):
             bledy.append(f"{gra['slug']}: trailer potrzebuje pola plakat (lokalny obraz)")
-        for pole in ("mp4", "plakat"):
+        for pole in ("mp4", "plakat", "mp4_en", "plakat_en"):
             if tr.get(pole) and not (KORZEN / tr[pole]).is_file():
                 bledy.append(f"{gra['slug']}: brak pliku trailera {tr[pole]}")
+        if tr.get("proporcje", "16:9") not in WYMIARY_FILMU:
+            bledy.append(f"{gra['slug']}: trailer.proporcje musi być jednym z {sorted(WYMIARY_FILMU)}")
     for w in gra["dziennik"]:
         if w.get("obraz") and w["obraz"] not in nazwy:
             bledy.append(f"{gra['slug']}: wpis {w['data']} ma obraz spoza galerii: {w['obraz']}")
     return bledy + sprawdz_artykuly(gra)
+
+
+# Proporcje filmu (pole trailer.proporcje) i wymiary znacznika <video>, z których przeglądarka liczy miejsce przed wczytaniem.
+WYMIARY_FILMU = {"16:9": (1280, 720), "9:16": (1080, 1920)}
+
+
+def plik_filmu(tr: dict, pole: str, jezyk: str) -> str | None:
+    """Plik filmu albo plakatu w danym języku: wersja angielska bierze pole z końcówką _en, jeśli jest w danych."""
+    return (tr.get(f"{pole}_en") if jezyk == "en" else None) or tr.get(pole)
 
 
 def sekcja_trailera(gra: dict, jezyk: str) -> str:
@@ -164,16 +175,20 @@ def sekcja_trailera(gra: dict, jezyk: str) -> str:
     {"mp4": "img/gry/<slug>/zwiastun.mp4", "plakat": "img/gry/<slug>/zwiastun.jpg", "ai": true}  plik z tej domeny, albo
     {"youtube": "<id filmu>", "plakat": "img/gry/<slug>/zwiastun.jpg"}  YouTube wczytywany dopiero po kliknięciu
     (youtube-nocookie.com), więc samo wejście na stronę nie łączy się z Google.
+    Opcjonalnie "mp4_en" i "plakat_en" (osobny film dla /en/) oraz "proporcje": "9:16" (film pionowy).
     """
     tr = gra.get("trailer")
     if not tr:
         return ""
     t = gra["teksty"][jezyk]
-    plakat = "/" + tr["plakat"]
+    plakat = "/" + plik_filmu(tr, "plakat", jezyk)
     znaczek = f' <span class="znaczek-ai">{e(t["ai_znaczek"])}</span>' if tr.get("ai", True) else ""
     if tr.get("mp4"):
-        film = (f'<video class="wideo" controls preload="none" aria-label="{e(t.get("wideo_nazwa") or t["wideo_tytul"])}" poster="{e(plakat)}" width="1280" height="720">'
-                f'<source src="/{e(tr["mp4"])}" type="video/mp4"></video>')
+        proporcje = tr.get("proporcje", "16:9")
+        szer, wys = WYMIARY_FILMU[proporcje]
+        klasa = "wideo wideo-pion" if proporcje == "9:16" else "wideo"
+        film = (f'<video class="{klasa}" controls preload="none" aria-label="{e(t.get("wideo_nazwa") or t["wideo_tytul"])}" poster="{e(plakat)}" width="{szer}" height="{wys}">'
+                f'<source src="/{e(plik_filmu(tr, "mp4", jezyk))}" type="video/mp4"></video>')
     else:
         yt = e(tr["youtube"])
         film = (f'<a class="wideo wideo-yt" href="https://www.youtube.com/watch?v={yt}" data-yt="{yt}">'
@@ -373,12 +388,13 @@ def dane_filmu(gra: dict, jezyk: str) -> dict | None:
         "@type": "VideoObject",
         "name": t.get("wideo_nazwa") or f'{gra["nazwa"]}: {t["wideo_tytul"]}',
         "description": t["wideo_opis"],
-        "thumbnailUrl": url(tr["plakat"]),
+        "thumbnailUrl": url(plik_filmu(tr, "plakat", jezyk)),
         "uploadDate": tr["data"],
     }
     if tr.get("mp4"):
-        film["contentUrl"] = url(tr["mp4"])
-        sekundy = czas_mp4(KORZEN / tr["mp4"])
+        mp4 = plik_filmu(tr, "mp4", jezyk)
+        film["contentUrl"] = url(mp4)
+        sekundy = czas_mp4(KORZEN / mp4)
         if sekundy:
             film["duration"] = f"PT{sekundy // 60}M{sekundy % 60}S" if sekundy >= 60 else f"PT{sekundy}S"
     else:
