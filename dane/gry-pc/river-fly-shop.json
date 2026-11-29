@@ -141,9 +141,9 @@
           "Doradzasz klientom, co założyć na dzisiejsze warunki, sprzedajesz muchy i budujesz reputację, która otwiera nowe łowiska."
         ]
       ],
-      "wideo_tytul": "Zwiastun",
-      "wideo_opis": "Zwiastun z wersji roboczej gry.",
-      "wideo_nazwa": "River Fly Shop: zwiastun gry o łowieniu na muchę (wersja robocza)",
+      "wideo_tytul": "Film z gry",
+      "wideo_opis": "Krótki film z wersji roboczej gry.",
+      "wideo_nazwa": "River Fly Shop: krótki film z wersji roboczej gry o łowieniu na muchę",
       "wideo_youtube": "Odtwórz na YouTube",
       "wideo_zgoda": "Po kliknięciu film wczyta się z YouTube (youtube-nocookie.com)."
     },
@@ -254,9 +254,9 @@
           "Advise customers on what to use in today's conditions, sell your flies and build a reputation that opens up new waters."
         ]
       ],
-      "wideo_tytul": "Trailer",
-      "wideo_opis": "Trailer from the work-in-progress build.",
-      "wideo_nazwa": "River Fly Shop: fly fishing game trailer (work-in-progress build)",
+      "wideo_tytul": "Gameplay video",
+      "wideo_opis": "A short video from the work-in-progress build.",
+      "wideo_nazwa": "River Fly Shop: short gameplay video from the work-in-progress fly fishing game",
       "wideo_youtube": "Play on YouTube",
       "wideo_zgoda": "Clicking loads the video from YouTube (youtube-nocookie.com)."
     }
@@ -265,53 +265,53 @@
     {
       "plik": "wedkarz-w-rzece",
       "ai": true,
-      "data": "2026-11-25",
+      "data": "2026-11-28",
       "opis": {
-        "pl": "Skawa: wędkarz brodzi w nurcie, sznur leży na wodzie obok kamienia",
-        "en": "The Skawa: the angler wades the current, the fly line lying on the water beside a boulder"
+        "pl": "Skawa: wędkarz brodzi po kolana obok kamienia w nurcie",
+        "en": "The Skawa: the angler wades knee-deep beside a boulder in the current"
       },
       "alt": {
-        "pl": "Zrzut z gry: wędkarz w spodniobutach stoi po uda w Skawie z uniesioną wędką muchową, sznur ciągnie się łukiem po wodzie obok kamienia, pod przejrzystą wodą widać otoczaki",
-        "en": "Game screenshot: an angler in waders stands thigh-deep in the Skawa river with a raised fly rod, the fly line curving across the water beside a boulder, cobbles visible through the clear water"
+        "pl": "Zrzut z gry: wędkarz w spodniobutach, kraciastej koszuli i czapce stoi w przejrzystej wodzie Skawy z uniesioną wędką muchową, po prawej kamień w nurcie, za rzeką gęsty las liściasty",
+        "en": "Game screenshot: an angler in waders, a checked shirt and a cap stands in the clear water of the Skawa river with a raised fly rod, a boulder in the current on the right and dense broadleaf woods across the river"
       }
     },
     {
-      "plik": "zdjecie-ryby",
+      "plik": "skawa-po-rzucie",
       "ai": true,
-      "data": "2026-11-22",
+      "data": "2026-11-28",
       "opis": {
-        "pl": "Zdjęcie pstrąga do notatnika",
-        "en": "A trout photo for the notebook"
+        "pl": "Skawa: sucha mucha spływa po rzucie, sznur leży łukiem na wodzie",
+        "en": "The Skawa: a dry fly drifting after the cast, the fly line lying in a curve on the water"
       },
       "alt": {
-        "pl": "Zrzut z gry: pstrąg potokowy w podbieraku zanurzonym w płytkiej wodzie nad kamienistym dnem",
-        "en": "Game screenshot: a brown trout in a landing net held in shallow water over a stony riverbed"
+        "pl": "Zrzut z gry: wędkarz stoi po prawej w nurcie Skawy pod koronami drzew i trzyma wędkę nisko, sznur muchowy schodzi ze szczytówki na wodę i ciągnie się łukiem obok kamienia",
+        "en": "Game screenshot: an angler stands on the right in the Skawa current under the tree canopy holding the rod low, the fly line running from the rod tip onto the water and curving past a boulder"
       }
     },
     {
-      "plik": "sklep",
+      "plik": "rzut-petla",
       "ai": true,
-      "data": "2026-11-22",
+      "data": "2026-11-28",
       "opis": {
-        "pl": "Sklep: klient pyta o muchę, towar w działach",
-        "en": "The shop: a customer asks for a fly, stock sorted into sections"
+        "pl": "Skawa o poranku: sznur rozwija się nad wodą we mgle",
+        "en": "The Skawa in the morning: the fly line unrolling over the water in the mist"
       },
       "alt": {
-        "pl": "Zrzut z gry: ekran sklepu muszkarskiego z portretem klienta, jego pytaniem o muchę i listą much do polecenia",
-        "en": "Game screenshot: the fly shop screen with a customer portrait, his question about a fly and a list of flies to recommend"
+        "pl": "Zrzut z gry: poranna mgła nad Skawą, wędkarz brodzi w nurcie i kończy rzut, sznur muchowy rozwija się łukiem nad wodą obok kamienia, nad rzeką zamykają się korony drzew",
+        "en": "Game screenshot: morning mist over the Skawa river, an angler wades the current finishing a cast, the fly line unrolling in an arc above the water beside a boulder, tree crowns closing over the river"
       }
     },
     {
-      "plik": "imadlo",
+      "plik": "skawa-poranek",
       "ai": true,
-      "data": "2026-11-20",
+      "data": "2026-11-28",
       "opis": {
-        "pl": "Imadło: przepis krok po kroku i materiały w szufladach",
-        "en": "The vise: a step-by-step recipe and materials in drawers"
+        "pl": "Skawa o poranku: spływ suchej muchy pod drzewami",
+        "en": "The Skawa in the morning: a dry fly drift under the trees"
       },
       "alt": {
-        "pl": "Zrzut z gry: ekran wiązania much z listą materiałów i krokami przepisu przy imadle",
-        "en": "Game screenshot: the fly tying screen with a list of materials and the recipe steps at the vise"
+        "pl": "Zrzut z gry: wędkarz stoi w Skawie w porannym, zamglonym świetle, sznur muchowy leży łukiem na spokojnej wodzie, w wodzie odbijają się drzewa z obu brzegów",
+        "en": "Game screenshot: an angler stands in the Skawa river in hazy morning light, the fly line lying in a curve on the calm water, trees from both banks reflected in the river"
       }
     },
     {
@@ -330,79 +330,105 @@
     {
       "plik": "san-bachlawa",
       "ai": true,
-      "data": "2026-11-25",
+      "data": "2026-11-28",
       "opis": {
-        "pl": "San, Bachlawa od ławeczki: pętla sznura nad płycizną z kamieniami",
-        "en": "The San, Bachlawa stretch by the bench: the line loop over shallows with boulders"
+        "pl": "San, Bachlawa od ławeczki: pętla sznura w rzucie do tyłu",
+        "en": "The San, Bachlawa stretch by the bench: the line loop on the back cast"
       },
       "alt": {
-        "pl": "Zrzut z gry: wędkarz brodzi w Sanie i wykonuje rzut, pętla sznura muchowego leci nad wodą, w płyciźnie leżą kamienie, po prawej brzeg z otoczaków, w tle zalesione wzgórza",
-        "en": "Game screenshot: an angler wades the San river and casts, the fly line loop travelling above the water, boulders in the shallows, a cobble bank on the right and wooded hills behind"
-      }
-    },
-    {
-      "plik": "skawa-po-rzucie",
-      "ai": true,
-      "data": "2026-11-22",
-      "opis": {
-        "pl": "Skawa w Witanowicach: sucha mucha po rzucie",
-        "en": "The Skawa at Witanowice: a dry fly after the cast"
-      },
-      "alt": {
-        "pl": "Zrzut z gry: widok zza pleców wędkarza na Skawę, sznur muchowy leży łukiem na wodzie po rzucie",
-        "en": "Game screenshot: a view over the angler's shoulder on the Skawa river, the fly line lying in a curve on the water after the cast"
-      }
-    },
-    {
-      "plik": "hol",
-      "ai": true,
-      "data": "2026-11-22",
-      "opis": {
-        "pl": "San: hol pstrąga",
-        "en": "The San: playing a trout"
-      },
-      "alt": {
-        "pl": "Zrzut z gry: wędkarz stoi w Sanie z uniesioną wędką muchową podczas holu pstrąga, w tle góry",
-        "en": "Game screenshot: an angler stands in the San river with a raised fly rod while playing a trout, hills in the background"
-      }
-    },
-    {
-      "plik": "rzut-petla",
-      "ai": true,
-      "data": "2026-11-25",
-      "opis": {
-        "pl": "Skawa: pętla sznura w locie pod drzewami",
-        "en": "The Skawa: the fly line loop in the air under the trees"
-      },
-      "alt": {
-        "pl": "Zrzut z gry: wędkarz brodzi w Skawie pod koronami drzew, sznur muchowy rozwija się pętlą nad wodą obok kamienia",
-        "en": "Game screenshot: an angler wades the Skawa river under the tree canopy, the fly line unrolling in a loop above the water beside a boulder"
+        "pl": "Zrzut z gry: wędkarz brodzi środkiem Sanu i wykonuje rzut, ciasna pętla sznura muchowego leci za nim nad brzegiem z otoczaków, w płyciźnie leżą kamienie, w tle zalesione wzgórza",
+        "en": "Game screenshot: an angler wades mid-river in the San and casts, a tight fly line loop travelling behind him above a cobble bank, boulders in the shallows and wooded hills behind"
       }
     },
     {
       "plik": "san-brodzenie",
       "ai": true,
-      "data": "2026-11-22",
+      "data": "2026-11-28",
       "opis": {
-        "pl": "San: brodzenie na szerokiej wodzie",
-        "en": "The San: wading wide water"
+        "pl": "San: brodzenie na szerokiej, płytkiej wodzie",
+        "en": "The San: wading wide, shallow water"
       },
       "alt": {
-        "pl": "Zrzut z gry: wędkarz w spodniobutach brodzi z wędką muchową na szerokim, spokojnym odcinku Sanu",
-        "en": "Game screenshot: an angler in waders wades a wide, calm stretch of the San river with a fly rod"
+        "pl": "Zrzut z gry: wędkarz w spodniobutach brodzi z wędką muchową na szerokim, płytkim odcinku Sanu, przez przejrzystą wodę widać otoczaki, po prawej kamienie w nurcie, w tle las i wzgórza",
+        "en": "Game screenshot: an angler in waders wades with a fly rod on a wide, shallow stretch of the San river, cobbles visible through the clear water, boulders in the current on the right, woods and hills behind"
       }
     },
     {
-      "plik": "glowacica",
+      "plik": "hol",
       "ai": true,
-      "data": "2026-11-21",
+      "data": "2026-11-28",
       "opis": {
-        "pl": "Głowacica w podbieraku",
-        "en": "A huchen in the landing net"
+        "pl": "San: hol pstrąga, wędka wygięta w łuk",
+        "en": "The San: playing a trout, the rod bent into an arc"
       },
       "alt": {
-        "pl": "Zrzut z gry: duża głowacica leży w podbieraku na płyciźnie, wokół otoczaki",
-        "en": "Game screenshot: a large huchen lies in a landing net in the shallows, surrounded by cobbles"
+        "pl": "Zrzut z gry: wędkarz stoi w Sanie przy brzegu z otoczaków i holuje rybę, wędka muchowa wygięta w łuk, napięty sznur biegnie w poprzek rzeki, w tle wzgórza",
+        "en": "Game screenshot: an angler stands in the San river by a cobble bank playing a fish, the fly rod bent into an arc and the tight line running across the river, hills in the background"
+      }
+    },
+    {
+      "plik": "zdjecie-ryby",
+      "ai": true,
+      "data": "2026-11-28",
+      "opis": {
+        "pl": "Zdjęcie do notatnika: pstrąg potokowy w podbieraku",
+        "en": "A photo for the notebook: a brown trout in the landing net"
+      },
+      "alt": {
+        "pl": "Zrzut z gry: pstrąg potokowy z czarnymi i czerwonymi kropkami leży w siatce drewnianego podbieraka w kształcie kropli, pod wodą widać otoczaki na dnie",
+        "en": "Game screenshot: a brown trout with black and red spots lies in the mesh of a teardrop-shaped wooden landing net, cobbles visible on the riverbed below"
+      }
+    },
+    {
+      "plik": "podbierak-z-reki",
+      "ai": true,
+      "data": "2026-11-28",
+      "opis": {
+        "pl": "Skawa: pstrąg w podbieraku, wędkarz trzyma go nad wodą",
+        "en": "The Skawa: a trout in the landing net, held over the water"
+      },
+      "alt": {
+        "pl": "Zrzut z gry: ręka wędkarza w kraciastej koszuli trzyma za rączkę drewniany podbierak z pstrągiem nad przejrzystą wodą z otoczakami",
+        "en": "Game screenshot: an angler's hand in a checked shirt holds a wooden landing net with a trout by the handle above clear water and cobbles"
+      }
+    },
+    {
+      "plik": "nimfa-pod-woda",
+      "ai": true,
+      "data": "2026-11-28",
+      "opis": {
+        "pl": "Pod wodą: nimfa z główką spływa tuż nad dnem",
+        "en": "Underwater: a beadhead nymph drifting just above the riverbed"
+      },
+      "alt": {
+        "pl": "Zrzut z gry spod wody: mała nimfa z miedzianą główką wisi na cienkim przyponie tuż nad kamienistym dnem, w oddali nogi brodzącego wędkarza",
+        "en": "Underwater game screenshot: a small copper beadhead nymph hangs on a thin tippet just above the stony riverbed, the wading angler's legs in the distance"
+      }
+    },
+    {
+      "plik": "sklep",
+      "ai": true,
+      "data": "2026-11-28",
+      "opis": {
+        "pl": "Sklep: stała klientka opisuje, co widziała nad wodą",
+        "en": "The shop: a regular describes what she saw by the river"
+      },
+      "alt": {
+        "pl": "Zrzut z gry: ekran sklepu muszkarskiego z portretem stałej klientki, jej opisem owadów i stanu wody znad rzeki oraz listą suchych much do polecenia",
+        "en": "Game screenshot: the fly shop screen with a portrait of a regular customer, her account of the insects and water she saw by the river, and a list of dry flies to recommend"
+      }
+    },
+    {
+      "plik": "imadlo",
+      "ai": true,
+      "data": "2026-11-28",
+      "opis": {
+        "pl": "Imadło: mucha w 3D powstaje krok po kroku z materiałów w szufladach",
+        "en": "The vise: a 3D fly built step by step from materials in the drawers"
+      },
+      "alt": {
+        "pl": "Zrzut z gry: ekran wiązania much z trójwymiarowym podglądem suchej muchy w imadle, listą kroków wiązania, szufladą haczyków i oceną podobieństwa wzoru do jętki majowej",
+        "en": "Game screenshot: the fly tying screen with a 3D preview of a dry fly in the vise, the list of tying steps, the hook drawer and a score of how closely the pattern matches the mayfly"
       }
     },
     {
@@ -420,6 +446,18 @@
     }
   ],
   "dziennik": [
+    {
+      "data": "2026-11-29",
+      "obraz": "podbierak-z-reki",
+      "tytul": {
+        "pl": "Nowy podbierak, przypon w oczku muchy i oddychające ryby",
+        "en": "A new landing net, the tippet at the hook eye and breathing fish"
+      },
+      "tekst": {
+        "pl": "Podbierak ma drewnianą obręcz w kształcie kropli i głęboką siatkę z dnem, a złowiona ryba leży w niej tak jak w prawdziwym podbieraku. Mucha wisi na przyponie za oczko haczyka, także pod wodą, gdzie widać nimfę spływającą tuż nad dnem. Ryby poruszają pokrywami skrzelowymi, a w holu i w podbieraku oddychają szybciej. Ustawienia otwierasz w każdej chwili przyciskiem na górnym pasku albo klawiszem F10, a mocniejszy komputer może wybrać poziom grafiki „bardzo wysoka”. Zdjęcia w galerii i krótki film pochodzą z tej wersji gry.",
+        "en": "The landing net has a teardrop-shaped wooden frame and a deep mesh bag, and a landed fish lies in it the way it would in a real net. The fly hangs on the tippet by the hook eye, also underwater, where you can watch a nymph drifting just above the riverbed. Fish move their gill covers and breathe faster while being played and in the net. You can open the settings at any time with a button on the top bar or the F10 key, and a stronger computer can pick the \"very high\" graphics level. The gallery screenshots and the short video come from this version of the game."
+      }
+    },
     {
       "data": "2026-11-22",
       "obraz": "kamienie-w-nurcie",
@@ -520,7 +558,10 @@
   "trailer": {
     "mp4": "img/gry/river-fly-shop/zwiastun.mp4",
     "plakat": "img/gry/river-fly-shop/zwiastun.jpg",
+    "mp4_en": "img/gry/river-fly-shop/zwiastun-en.mp4",
+    "plakat_en": "img/gry/river-fly-shop/zwiastun-en.jpg",
+    "proporcje": "9:16",
     "ai": true,
-    "data": "2026-11-25"
+    "data": "2026-11-29"
   }
 }

@@ -158,6 +158,8 @@ section.naglowek + section.filary { border-top: 0; }
 
 /* Zwiastun: pojawia się dopiero po dodaniu filmu w danych. */
 .wideo { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; background: #000; }
+/* Film pionowy (trailer.proporcje = "9:16"): wysokość do 80% okna i najwyżej 720 px, szerokość z proporcji. */
+.wideo-pion { width: min(100%, calc(min(80vh, 720px) * 9 / 16)); height: auto; aspect-ratio: 9 / 16; margin: 0 auto; }
 .wideo-yt { position: relative; overflow: hidden; }
 .wideo-yt img { width: 100%; height: 100%; object-fit: cover; }
 .wideo-play {
