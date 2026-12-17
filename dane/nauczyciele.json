@@ -35,7 +35,7 @@
   "prywatnosc": [
     {"ikona": "🚫", "kolor": "r", "tytul": "Brak reklam", "opis": "W grze nie ma reklam, losowania nagród ani subskrypcji."},
     {"ikona": "📴", "kolor": "f", "tytul": "Działa bez internetu", "opis": "Do grania nie potrzeba połączenia z internetem. Gra nie prosi o dostęp do mikrofonu, kamery, kontaktów ani lokalizacji."},
-    {"ikona": "🔒", "kolor": "m", "tytul": "Gra nie zbiera danych", "opis": "Bez kont i bez wysyłania danych. Postępy i imię detektywa zostają w pamięci telefonu. Ewentualny zakup obsługuje Google Play."},
+    {"ikona": "🔒", "kolor": "m", "tytul": "Gra nie zbiera danych", "opis": "Bez kont i bez wysyłania danych. Postępy i imię detektywa zostają w pamięci telefonu. Ewentualny zakup obsługuje Google Play. Gra działa też pod kontrolą rodzicielską Family Link."},
     {"ikona": "📊", "kolor": "s", "tytul": "Raport postępów dla rodzica", "opis": "Strefa rodzica za bramką pokazuje postępy w każdej krainie i najtrudniejsze wyrazy. Raport liczy się na telefonie i nigdzie nie jest wysyłany."}
   ],
   "testy_tytul": "Pomóż nam rozwijać Ortopotwory",
