@@ -175,6 +175,7 @@
   ],
   "dla_rodzicow": [
     "Bez reklam, bez kont i bez zbierania danych. Gra działa offline i nie prosi o dostęp do zdjęć, mikrofonu, kontaktów ani lokalizacji.",
+    "Działa na telefonie dziecka z kontrolą rodzicielską Family Link: limity czasu ekranu działają jak w innych aplikacjach, a zakup przez Google Play rodzic może zatwierdzić w Family Link.",
     "Strefa dla rodzica za bramką: raport postępów w każdej krainie i najtrudniejsze wyrazy. Wszystko liczone na telefonie.",
     "Gwiazdki są za dokładność, nie za szybkość. Ozdoby kupuje się za gwiazdki, bez prawdziwych pieniędzy i bez losowania.",
     "Detektyw ma tylko imię, bez nazwiska i zdjęcia. Akta sprawy dla starszych dzieci (10–12 lat) uczą uzasadniać pisownię regułą."
@@ -228,6 +229,6 @@
   "cena": [
     "Pierwsza kraina, Bagno Ósemki (ó/u), jest za darmo i bez limitu czasu.",
     "Pełna wersja otwiera pozostałe krainy: Wulkan Żarłoka, Kominy Chochlika, Śnieżną Grotę i Bąblowe Jezioro. To jednorazowy zakup za 19,99 zł, bez subskrypcji i bez waluty w grze.",
-    "Zakup jest tylko w strefie rodzica, za bramką, więc dziecko nie kupi niczego przypadkiem."
+    "Zakup jest tylko w strefie rodzica, za bramką, więc dziecko nie kupi niczego przypadkiem. Jeśli telefon dziecka jest pod kontrolą Family Link, zakup możesz dodatkowo zatwierdzać w Family Link."
   ]
 }
