@@ -2,6 +2,8 @@
 
 Strona firmy Artur Byrski Link Technologies. Statyczny HTML na GitHub Pages: gałąź `main`
 jest od razu produkcją (domena z `CNAME`). Szczegóły generatora i danych: `README.md`.
+Praca nad stroną River Fly Shop krok po kroku (podłączenie, typowe zmiany, sprawdzenie, PR):
+`_instrukcje/strona-river-fly-shop.md`.
 
 ## Podłączenie
 
