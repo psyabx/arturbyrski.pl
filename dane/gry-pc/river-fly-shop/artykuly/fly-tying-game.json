@@ -1,0 +1,24 @@
+{
+  "slug": "fly-tying-game",
+  "jezyk": "en",
+  "para": "wiazanie-much-w-grze",
+  "opublikowano": "2026-12-21",
+  "szkic": false,
+  "tytul": "A fly tying game: the vise, recipes and the fly shop in River Fly Shop",
+  "opis": "What fly tying looks like in River Fly Shop: a 3D vise, step-by-step recipes, materials in drawers and the flies your shop customers ask for.",
+  "tresc": [
+    {"p": "For many fly anglers, tying flies is half the fun. Winter evenings at the vise, looking for a pattern that will work on a particular river, and the joy of catching a fish on a fly you tied yourself. In fishing games this part usually disappears or turns into buying a ready-made fly from a menu. In River Fly Shop the vise is one of the three pillars of the game."},
+    {"obraz": "imadlo"},
+    {"h2": "How you tie flies in the game"},
+    {"p": "In the evening you sit down at the vise and tie a fly from a recipe, step by step: hook, bead, tail, abdomen, thorax. The fly takes shape in 3D in front of you. Materials sit in drawers sorted into sections, like on a real tying desk: hooks, beads, feathers, fur and dubbing, threads, wires and synthetics."},
+    {"h2": "Materials matter"},
+    {"p": "Every material tells you what it is for. A fine-wire dry fly hook does not pull the fly under. A 2X long nymph hook leaves room for a slim abdomen. A gold tungsten bead gets a nymph down fast in quick water, and a few pheasant tail fibres make a thin, barred tail. Better materials, such as jig hooks or copper tungsten beads, unlock at the wholesaler as your shop earns a reputation."},
+    {"h2": "From the vise to the display case"},
+    {"p": "Proven patterns go into your notebook and into the shop's display case. Customers come in asking what to fish in the current conditions: the season, the weather, the water level and the insects that are hatching right now. Recommend the right fly and the shop's reputation grows, opening new waters. If something runs out in the display case, you tie it at the vise that evening."},
+    {"h2": "Flies on the river"},
+    {"p": "You take the flies from your vise to the Skawa and the San. You can catch insects over the water with a net to see what is hatching and match your fly to it. You fish five methods: dry fly, short-line nymphing, dry-dropper, wet fly and streamer."},
+    {"h2": "Who it is for"},
+    {"lista": ["Fly anglers who tie their own flies and want to see familiar patterns in a game.", "People who want to start: recipes guide you step by step and explain what each material does.", "Players who enjoy calm games about crafting and running a shop."]},
+    {"p": "River Fly Shop is in development. There is a playable Windows test build, and you can sign up for future playtests with one email."}
+  ]
+}

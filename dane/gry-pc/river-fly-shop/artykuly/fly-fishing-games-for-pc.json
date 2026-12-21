@@ -1,0 +1,31 @@
+{
+  "slug": "fly-fishing-games-for-pc",
+  "jezyk": "en",
+  "para": "gry-o-wedkarstwie-muchowym-na-pc",
+  "opublikowano": "2026-12-21",
+  "szkic": false,
+  "tytul": "Fly fishing games for PC: an overview (2026)",
+  "opis": "Which fly fishing games are there on PC? An overview of fishing games and simulators with real fly fishing: what they offer, how realistic they are and whether you can tie flies.",
+  "tresc": [
+    {"p": "There are surprisingly few fly fishing games. Most PC fishing games focus on spinning, bottom fishing and float fishing, and fly fishing is either one method among many or missing entirely. Below are the games where fly fishing is the core of the game or a full method. This list is current as of December 2026; check the store page before you buy."},
+    {"p": "To be upfront: I am making one of the games on this list, River Fly Shop. I describe it the same way as the others, only what actually works in it."},
+    {"h2": "Fishing on the Fly"},
+    {"p": "An indie fly fishing simulator from a one-person studio in the US. Its developer, Mac Clark, is a former fishing guide, and it shows: rivers modelled on famous American trout waters, a focus on realism and chapters of fly fishing lore. In the trophy room you can sit down at the vise and tie flies. It has been on Steam since 2019, and according to its store page it is no longer actively developed."},
+    {"lista": ["For: fly anglers who want realism and American rivers.", "Fly tying: yes."]},
+    {"h2": "River Legends: A Fly Fishing Adventure"},
+    {"p": "A calm pixel-art game by Dantat Studio, released in 2019. You fly fish the rivers and lakes of the fictional Pine Canyon, earn experience, buy better gear and unlock new spots. It is more an adventure game with RPG elements than a simulator, and it is friendly to players who have never held a fly rod."},
+    {"lista": ["For: players who like calm, simple games.", "Fly tying: no.", "Realism: low, simplified on purpose."]},
+    {"h2": "Ultimate Fishing Simulator 2"},
+    {"p": "A large, general fishing simulator with waters around the world. Fly fishing is one of its methods, next to float fishing, spinning and bottom fishing. A good pick if you want to fish many ways and fly fishing is just one of them."},
+    {"h2": "Fishing Planet"},
+    {"p": "A free-to-play fishing simulator focused on realism, with many waters and online play. On most waters you can choose fly fishing instead of the standard methods. Gear and some waters are unlocked in game or bought."},
+    {"h2": "Fly Fishing Simulator HD and Fly Tying Simulator"},
+    {"p": "Two apps by Pishtech: a fly fishing simulator built on photos of real waters, and a separate fly tying simulator with a 3D vise, a guided mode and a free mode. They run mainly on phones and tablets; Fly Tying Simulator is also on the Microsoft Store for Windows."},
+    {"h2": "River Fly Shop (in development)"},
+    {"p": "A PC game I am making in Poland. It combines three things that none of the games above have together: 3D fly fishing, fly tying at the vise and running a small fly shop. Customers ask what to fish in today's conditions, and good advice builds the reputation that opens new waters."},
+    {"lista": ["Waters: the Skawa at Witanowice and the San on the Bachlawa stretch, modelled on real stretches of Polish rivers.", "Methods: dry fly with mending, euro nymphing (short-line nymphing), dry-dropper, wet fly and streamer, plus the roll cast when trees are behind you.", "Fish: brown trout, grayling, chub, nase, and sometimes a huchen on the San.", "Fly tying: yes, from recipes, step by step.", "Languages: English and Polish.", "Status: a playable Windows test build, no release date yet."]},
+    {"obraz": "skawa-po-rzucie"},
+    {"h2": "Which one should you play?"},
+    {"lista": ["Realistic fishing on American rivers: Fishing on the Fly.", "Something light and short: River Legends.", "Many fishing methods, with fly fishing as an extra: Ultimate Fishing Simulator 2 or Fishing Planet.", "Fly tying on your phone: Fly Tying Simulator.", "Polish trout rivers, tying your own flies and running a shop: River Fly Shop, once it is out. Playtest sign-ups are open now."]}
+  ]
+}
