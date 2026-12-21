@@ -1,0 +1,31 @@
+{
+  "slug": "gry-o-wedkarstwie-muchowym-na-pc",
+  "jezyk": "pl",
+  "para": "fly-fishing-games-for-pc",
+  "opublikowano": "2026-12-21",
+  "szkic": false,
+  "tytul": "Gry o wędkarstwie muchowym na PC: przegląd (2026)",
+  "opis": "Jakie są gry o wędkarstwie muchowym na PC? Przegląd symulatorów i gier wędkarskich z łowieniem na muchę: co oferują, jak bardzo są realistyczne i czy wiąże się w nich muchy.",
+  "tresc": [
+    {"p": "Gier o wędkarstwie muchowym jest zaskakująco mało. Większość gier wędkarskich na PC skupia się na spinningu, gruncie i spławiku, a mucha pojawia się w nich jako jedna z wielu metod albo wcale. Poniżej zebrałem tytuły, w których łowienie na muchę jest główną treścią gry albo pełnoprawną metodą. Stan na grudzień 2026; przed zakupem sprawdź aktualną stronę gry w sklepie."},
+    {"p": "Uczciwie od razu: piszę jedną z gier z tej listy, River Fly Shop. Opisuję ją tak samo jak pozostałe, czyli tylko to, co naprawdę w niej działa."},
+    {"h2": "Fishing on the Fly"},
+    {"p": "Niezależny symulator wędkarstwa muchowego od jednoosobowego studia z USA. Autor, Mac Clark, był przewodnikiem wędkarskim, i to widać po podejściu: rzeki wzorowane na znanych amerykańskich łowiskach pstrągowych, nacisk na realizm i rozdziały z wiedzą o muszkarstwie. W pokoju trofeów można usiąść przy imadle i wiązać muchy. Gra jest na Steamie od 2019 roku, a według jej strony nie jest już aktywnie rozwijana."},
+    {"lista": ["Dla kogo: muszkarze, którzy szukają realizmu i amerykańskich rzek.", "Wiązanie much: tak.", "Język polski: nie."]},
+    {"h2": "River Legends: A Fly Fishing Adventure"},
+    {"p": "Spokojna gra w stylu pixel art od Dantat Studio, wydana w 2019 roku. Łowisz na muchę w rzekach i jeziorach fikcyjnego Pine Canyon, zdobywasz doświadczenie, kupujesz lepszy sprzęt i odkrywasz nowe miejsca. To bardziej gra przygodowa z elementami RPG niż symulator, ale za to przyjemna dla osób, które z muchą nie mają doświadczenia."},
+    {"lista": ["Dla kogo: gracze, którzy lubią spokojne, proste gry.", "Wiązanie much: nie.", "Realizm: niski, celowo uproszczony."]},
+    {"h2": "Ultimate Fishing Simulator 2"},
+    {"p": "Duży, ogólny symulator wędkarski z łowiskami na całym świecie. Wędkarstwo muchowe jest tu jedną z metod obok spławika, spinningu i gruntu. Dobry wybór, jeśli chcesz łowić różnymi metodami, a mucha jest tylko jedną z nich."},
+    {"h2": "Fishing Planet"},
+    {"p": "Darmowy (free-to-play) symulator wędkarski nastawiony na realizm, z wieloma łowiskami i trybem sieciowym. Na większości łowisk można wybrać łowienie na muchę zamiast zwykłych metod. Sprzęt i część łowisk odblokowuje się w grze lub kupuje."},
+    {"h2": "Fly Fishing Simulator HD i Fly Tying Simulator"},
+    {"p": "Dwie aplikacje od Pishtech: symulator łowienia na muchę oparty na zdjęciach prawdziwych łowisk i osobny symulator wiązania much z imadłem 3D, trybem z podpowiedziami i trybem swobodnym. Działają głównie na telefonach i tabletach; Fly Tying Simulator jest też w sklepie Microsoft Store na Windows."},
+    {"h2": "River Fly Shop (w produkcji)"},
+    {"p": "Gra na PC, którą tworzę w Polsce. Łączy trzy rzeczy, których nie ma razem w żadnej z gier powyżej: łowienie na muchę w 3D, wiązanie much przy imadle i prowadzenie małego sklepu muchowego. Klienci pytają, na co łowić w danych warunkach, a dobra rada buduje reputację, która otwiera kolejne łowiska."},
+    {"lista": ["Łowiska: Skawa w Witanowicach i San na odcinku Bachlawa, wzorowane na prawdziwych odcinkach rzek.", "Metody: sucha mucha z mendingiem, krótka nimfa, sucha mucha z nimfą na skoku, mokra mucha i streamer, a przy drzewach za plecami rzut rolowany.", "Ryby: pstrąg potokowy, lipień, kleń, świnka, a na Sanie czasem głowacica.", "Wiązanie much: tak, według przepisów, krok po kroku.", "Język: polski i angielski.", "Stan: grywalna wersja testowa na Windows, bez daty premiery."]},
+    {"obraz": "skawa-po-rzucie"},
+    {"h2": "Którą grę wybrać?"},
+    {"lista": ["Chcesz realistycznego łowienia na amerykańskich rzekach: Fishing on the Fly.", "Chcesz czegoś lekkiego i krótkiego: River Legends.", "Chcesz łowić różnymi metodami, a mucha jest dodatkiem: Ultimate Fishing Simulator 2 albo Fishing Planet.", "Chcesz wiązać muchy na telefonie: Fly Tying Simulator.", "Chcesz łowić na polskich rzekach, wiązać muchy i prowadzić sklep: River Fly Shop, gdy wyjdzie. Do testów można się zgłosić już teraz."]}
+  ]
+}
