@@ -13,8 +13,8 @@
   },
   "profile": [],
   "slowa_kluczowe": {
-    "pl": ["symulator wędkarstwa muchowego", "gra o wędkarstwie muchowym", "wiązanie much", "symulator sklepu wędkarskiego", "krótka nimfa", "gra wędkarska na PC"],
-    "en": ["fly fishing simulator", "fly fishing game", "fly tying", "fly shop management", "euro nymphing", "fishing game for PC"]
+    "pl": ["gra o wędkarstwie muchowym", "gra wędkarska na PC", "symulator wędkarstwa muchowego", "gra o łowieniu na muchę", "wiązanie much", "symulator sklepu wędkarskiego", "krótka nimfa"],
+    "en": ["fly fishing game", "fly fishing simulator", "fishing game for PC", "fly tying game", "fly shop management", "euro nymphing", "cozy fishing game"]
   },
   "kampanie": [
     "facebook",
@@ -35,8 +35,8 @@
   "obraz_udostepniania": "img/gry/river-fly-shop/kapsula.jpg",
   "teksty": {
     "pl": {
-      "seo_tytul": "River Fly Shop: symulator wędkarstwa muchowego na PC",
-      "seo_opis": "Spokojny symulator wędkarstwa muchowego na PC: pstrągi i lipienie na Skawie i Sanie, wiązanie much i sklep muszkarski. W produkcji, zapisy na testy.",
+      "seo_tytul": "River Fly Shop: gra o wędkarstwie muchowym na PC",
+      "seo_opis": "Spokojna gra wędkarska o wędkarstwie muchowym na PC: łowienie na muchę na Skawie i Sanie, wiązanie much i sklep muszkarski. W produkcji, zapisy na testy.",
       "podtytul": "Sklep muchowy nad rzeką. Gra na PC w produkcji.",
       "tytul_roboczy": "tytuł roboczy",
       "status": "W produkcji · PC (Windows) · bez daty premiery",
@@ -145,11 +145,12 @@
       "wideo_opis": "Krótki film z wersji roboczej gry.",
       "wideo_nazwa": "River Fly Shop: krótki film z wersji roboczej gry o łowieniu na muchę",
       "wideo_youtube": "Odtwórz na YouTube",
-      "wideo_zgoda": "Po kliknięciu film wczyta się z YouTube (youtube-nocookie.com)."
+      "wideo_zgoda": "Po kliknięciu film wczyta się z YouTube (youtube-nocookie.com).",
+      "gatunek": "gra o wędkarstwie muchowym na PC"
     },
     "en": {
-      "seo_tytul": "River Fly Shop: fly fishing simulator and fly shop game (PC)",
-      "seo_opis": "Calm fly fishing simulator for PC: dry fly, euro nymphing and streamer on Polish rivers, fly tying and a fly shop. In development, playtest sign-ups open.",
+      "seo_tytul": "River Fly Shop: fly fishing game and simulator for PC",
+      "seo_opis": "A calm fly fishing game for PC: dry fly, euro nymphing and streamer on Polish rivers, fly tying and a fly shop. In development, playtest sign-ups open.",
       "podtytul": "A fly shop by the river. A PC game in development.",
       "tytul_roboczy": "working title",
       "status": "In development · PC (Windows) · no release date yet",
@@ -258,7 +259,8 @@
       "wideo_opis": "A short video from the work-in-progress build.",
       "wideo_nazwa": "River Fly Shop: short gameplay video from the work-in-progress fly fishing game",
       "wideo_youtube": "Play on YouTube",
-      "wideo_zgoda": "Clicking loads the video from YouTube (youtube-nocookie.com)."
+      "wideo_zgoda": "Clicking loads the video from YouTube (youtube-nocookie.com).",
+      "gatunek": "a fly fishing game for PC"
     }
   },
   "galeria": [

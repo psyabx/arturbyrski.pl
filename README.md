@@ -195,7 +195,8 @@ grafiką AI mają w danych `"ai": true`. Gdy mają to wszystkie zrzuty, strona p
 wędkarzami, bez imion i danych osobowych.
 
 **Wyszukiwarki:** `seo_tytul` (do około 60 znaków) i `seo_opis` (do około 155 znaków) trafiają do `<title>`, opisu strony
-i podglądu przy udostępnianiu. `o_grze_tytul` to nagłówek sekcji „O grze”, a `pytania` (pary pytanie i odpowiedź) tworzą
+i podglądu przy udostępnianiu. `gatunek` (opcjonalne) to krótki dopisek pod nazwą w `<h1>`, np. „gra o wędkarstwie
+muchowym na PC”, żeby główny nagłówek mówił wyszukiwarkom, czym jest gra. `o_grze_tytul` to nagłówek sekcji „O grze”, a `pytania` (pary pytanie i odpowiedź) tworzą
 sekcję „Częste pytania”. Każdy zrzut w galerii ma krótki podpis `opis` i dłuższy tekst zastępczy `alt`, który opisuje to,
 co naprawdę widać na obrazie; bez pola `alt` strona używa podpisu. Dane strukturalne (gra, zwiastun, ścieżka nawigacji
 i częste pytania) generator składa sam z tych samych pól. Zwiastun trafia do nich, gdy `trailer` ma pole `data`

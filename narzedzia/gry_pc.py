@@ -445,6 +445,8 @@ def dane_gry(gra: dict, jezyk: str) -> dict:
         "applicationCategory": "Game",
         "genre": (["Simulation", "Fishing", "Fly fishing"] if jezyk == "en"
                   else ["Symulator", "Wędkarstwo", "Wędkarstwo muchowe"]),
+        "about": {"@type": "Thing", "name": "Fly fishing" if jezyk == "en" else "Wędkarstwo muchowe",
+                  "sameAs": "https://en.wikipedia.org/wiki/Fly_fishing"},
         "creativeWorkStatus": "In development" if jezyk == "en" else "W produkcji",
         "author": [tworca, firma] if tworca else firma,
         "publisher": firma,
@@ -543,7 +545,7 @@ def strona_gry(gra: dict, jezyk: str, blok_stat: str, kampania: str | None = Non
 <section class="naglowek">
   <img src="/{e(n["plik"])}" alt="{e(n["opis"][jezyk])}" width="{n["szerokosc"]}" height="{n["wysokosc"]}">
   <div class="wrap">
-    <h1>{e(gra["nazwa"])}{tytul_roboczy}</h1>
+    <h1>{e(gra["nazwa"])}{tytul_roboczy}{f'<span class="h1-gatunek">{e(t["gatunek"])}</span>' if t.get("gatunek") else ""}</h1>
     <p class="haslo">{e(t.get("haslo") or t["podtytul"])}</p>
     {f'<p class="lead">{e(t["lead"])}</p>' if t.get("lead") else ""}
     <p class="status">{e(t["status"])}</p>
