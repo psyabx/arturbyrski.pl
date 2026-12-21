@@ -778,9 +778,11 @@ def tresc_artykulu(gra: dict, a: dict) -> str:
             czesci.append("<ul>" + "".join(f"<li>{e(x)}</li>" for x in blok["lista"]) + "</ul>")
         elif "obraz" in blok:
             z = gal[blok["obraz"]]
+            znaczek = (f' <span class="znaczek-ai">{e(gra["teksty"][a["jezyk"]]["ai_znaczek"])}</span>'
+                       if z.get("ai") else "")
             czesci.append(f'<figure><a href="/{obraz(z["plik"], gra)}"><img src="/{obraz(z["plik"], gra, maly=True)}" '
                           f'alt="{e(alt(z, a["jezyk"]))}" width="800" height="450" loading="lazy"></a>'
-                          f'<figcaption>{e(z["opis"][a["jezyk"]])}</figcaption></figure>')
+                          f'<figcaption>{e(z["opis"][a["jezyk"]])}{znaczek}</figcaption></figure>')
     return "\n  ".join(czesci)
 
 

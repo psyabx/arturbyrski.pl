@@ -6,8 +6,16 @@
 
 - [River Fly Shop: gra o wędkarstwie muchowym na PC](https://arturbyrski.pl/gry/river-fly-shop/): Spokojna gra wędkarska o wędkarstwie muchowym na PC: łowienie na muchę na Skawie i Sanie, wiązanie much i sklep muszkarski. W produkcji, zapisy na testy.
 - [Prywatność: zgłoszenia do testów River Fly Shop](https://arturbyrski.pl/gry/river-fly-shop/prywatnosc/): Jak traktujemy adresy e-mail osób zgłaszających się do testów River Fly Shop i jak liczymy odwiedziny strony.
+- [Artykuły · River Fly Shop](https://arturbyrski.pl/gry/river-fly-shop/artykuly/): Artykuły o grze River Fly Shop: jak powstaje, jak działa i skąd biorą się jej realia.
+- [Wiązanie much w grze: imadło, przepisy i sklep w River Fly Shop · River Fly Shop](https://arturbyrski.pl/gry/river-fly-shop/artykuly/wiazanie-much-w-grze/): Jak wygląda wiązanie much w River Fly Shop: imadło w 3D, przepisy krok po kroku, materiały w szufladach i muchy, o które pytają klienci sklepu.
+- [Krótka nimfa w grze: jak działa łowienie na nimfę w River Fly Shop · River Fly Shop](https://arturbyrski.pl/gry/river-fly-shop/artykuly/krotka-nimfa-w-grze/): Jak w grze wędkarskiej oddać łowienie na krótką nimfę: prowadzenie szczytówki, kontakt z nimfą, brania i dobór ciężaru do nurtu. Na przykładzie Skawy i Sanu w River Fly Shop.
+- [Gry o wędkarstwie muchowym na PC: przegląd (2026) · River Fly Shop](https://arturbyrski.pl/gry/river-fly-shop/artykuly/gry-o-wedkarstwie-muchowym-na-pc/): Jakie są gry o wędkarstwie muchowym na PC? Przegląd symulatorów i gier wędkarskich z łowieniem na muchę: co oferują, jak bardzo są realistyczne i czy wiąże się w nich muchy.
 - [River Fly Shop: fly fishing game and simulator for PC](https://arturbyrski.pl/en/games/river-fly-shop/): A calm fly fishing game for PC: dry fly, euro nymphing and streamer on Polish rivers, fly tying and a fly shop. In development, playtest sign-ups open.
 - [Privacy: River Fly Shop playtest sign-ups](https://arturbyrski.pl/en/games/river-fly-shop/privacy/): How we handle email addresses of people who sign up for the River Fly Shop playtest, and how we count visits.
+- [Articles · River Fly Shop](https://arturbyrski.pl/en/games/river-fly-shop/articles/): Articles about River Fly Shop: how it is made, how it works and where its details come from.
+- [A fly tying game: the vise, recipes and the fly shop in River Fly Shop · River Fly Shop](https://arturbyrski.pl/en/games/river-fly-shop/articles/fly-tying-game/): What fly tying looks like in River Fly Shop: a 3D vise, step-by-step recipes, materials in drawers and the flies your shop customers ask for.
+- [Fly fishing games for PC: an overview (2026) · River Fly Shop](https://arturbyrski.pl/en/games/river-fly-shop/articles/fly-fishing-games-for-pc/): Which fly fishing games are there on PC? An overview of fishing games and simulators with real fly fishing: what they offer, how realistic they are and whether you can tie flies.
+- [Euro nymphing in a fishing game: how short-line nymphing works in River Fly Shop · River Fly Shop](https://arturbyrski.pl/en/games/river-fly-shop/articles/euro-nymphing-in-a-fishing-game/): How do you bring euro nymphing into a fly fishing game? Leading the rod tip, staying in contact with the nymph, seeing takes and matching weight to the current, on the Skawa and San rivers in River Fly Shop.
 
 ## Gry dla dzieci
 

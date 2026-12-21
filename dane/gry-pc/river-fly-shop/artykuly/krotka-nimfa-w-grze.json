@@ -1,0 +1,24 @@
+{
+  "slug": "krotka-nimfa-w-grze",
+  "jezyk": "pl",
+  "para": "euro-nymphing-in-a-fishing-game",
+  "opublikowano": "2026-12-21",
+  "szkic": false,
+  "tytul": "Krótka nimfa w grze: jak działa łowienie na nimfę w River Fly Shop",
+  "opis": "Jak w grze wędkarskiej oddać łowienie na krótką nimfę: prowadzenie szczytówki, kontakt z nimfą, brania i dobór ciężaru do nurtu. Na przykładzie Skawy i Sanu w River Fly Shop.",
+  "tresc": [
+    {"p": "Krótka nimfa to jedna z najskuteczniejszych metod na pstrągi i lipienie w polskich rzekach, a zarazem metoda, której najtrudniej nauczyć się z książki. Nie ma tu efektownego rzutu. Liczy się to, czy nimfa idzie przy dnie z prędkością wody i czy wędkarz czuje, co się z nią dzieje. Tak samo trudno oddać to w grze, dlatego krótka nimfa była dla mnie jednym z ważniejszych sprawdzianów w River Fly Shop."},
+    {"h2": "Na czym polega krótka nimfa"},
+    {"p": "Łowi się blisko siebie, na krótkim odcinku sznura albo samym przyponie. Ciężka nimfa, zwykle z główką wolframową, spływa przy dnie, a wędkarz prowadzi szczytówkę wędki tuż nad nią, z prędkością nurtu. Branie widać jako zatrzymanie, drgnięcie albo uskok sygnalizatora lub przyponu. Najwięcej ryb stoi tam, gdzie nurt zwalnia przy dnie: za kamieniami, na krawędziach rynien i w głębszych bystrzach."},
+    {"h2": "Jak to działa w grze"},
+    {"p": "W River Fly Shop prowadzisz szczytówkę za nimfą. Jeśli prowadzisz za szybko, nimfa wypływa z warstwy przy dnie i przestaje łowić. Jeśli za wolno, robi się luz, a luz ukrywa brania. Dobre prowadzenie to wąski pas pomiędzy tymi błędami, tak jak nad prawdziwą wodą."},
+    {"obraz": "nimfa-pod-woda"},
+    {"p": "Pod wodą widać, jak nimfa spływa tuż nad dnem z otoczaków. Ryby widzą wędkarza i jego cień, więc do dobrego stanowiska trzeba podejść, brodząc ostrożnie, a nie stanąć nad nim na brzegu. Podpowiedzi nad wodą można wyłączyć, żeby widzieć tylko to, co widziałby wędkarz."},
+    {"h2": "Ciężar nimfy a nurt"},
+    {"p": "Nimfę wiąże się w grze przy imadle. Każdy materiał ma swoją rolę: złoty koralik wolframowy szybko ściąga nimfę do dna w bystrym nurcie, lżejsza mosiężna główka pozwala łowić płycej i wolniej, a hak jigowy płynie ostrzem do góry, więc rzadziej zaczepia o kamienie. Dobór ciężaru do szybkości i głębokości wody to połowa sukcesu, tak w grze, jak i na rzece."},
+    {"h2": "Gdzie łowić na krótką nimfę w grze"},
+    {"lista": ["Skawa w Witanowicach: dostępna od początku, z prawdziwym układem dna i głębokości.", "San, odcinek Bachlawa od ławeczki: rynna pod drzewami, rynienki naprzeciw ławeczki i bystrza; otwiera się przy wyższej reputacji sklepu.", "Przed wyjściem nad wodę ustawiasz porę, pogodę i stan wody, a od nich zależy, gdzie stoją ryby i co biorą."]},
+    {"h2": "Krótka nimfa w sklepie"},
+    {"p": "Klienci sklepu też pytają o nimfy: na jaką wodę, jaki ciężar, jaki kolor. Dobra rada buduje reputację sklepu, a nimfy, których zabrakło w gablocie, wiążesz wieczorem przy imadle. Gra jest w produkcji; do testów wersji na Windows można zgłosić się jednym e-mailem."}
+  ]
+}
