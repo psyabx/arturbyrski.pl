@@ -283,3 +283,21 @@ button.przycisk[disabled] { opacity: 0.6; cursor: wait; }
 .inny-projekt p { margin: 4px 0; }
 .grupa-gier { margin-top: 48px; }
 .roboczy { font-size: .55em; font-weight: 400; white-space: nowrap; }
+
+/* Tabela porównania gier: przewija się w ramce, nie całą stroną. */
+.tabela-przewin { overflow-x: auto; margin: 16px 0 10px; border: 1px solid var(--linia); border-radius: 16px; background: var(--karta); }
+table.porownanie { border-collapse: collapse; width: 100%; min-width: 760px; font-size: 15px; }
+table.porownanie th, table.porownanie td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--linia); }
+table.porownanie thead th { font-weight: 700; }
+table.porownanie tbody tr:last-child th, table.porownanie tbody tr:last-child td { border-bottom: 0; }
+table.porownanie tr.nasza { background: rgba(255, 214, 102, .12); }
+/* Na telefonie każdy wiersz porównania to osobna karta z podpisanymi polami. */
+@media (max-width: 700px) {
+  .tabela-przewin { overflow: visible; border: 0; background: none; }
+  table.porownanie, table.porownanie tbody, table.porownanie tr, table.porownanie th, table.porownanie td { display: block; min-width: 0; }
+  table.porownanie thead { display: none; }
+  table.porownanie tr { background: var(--karta); border: 1px solid var(--linia); border-radius: 16px; margin-bottom: 12px; padding: 4px 0; }
+  table.porownanie th, table.porownanie td { border-bottom: 0; padding: 6px 14px; }
+  table.porownanie tbody th { font-size: 16px; }
+  table.porownanie td::before { content: attr(data-etykieta); display: block; font-size: 13px; color: var(--cichy); font-weight: 600; }
+}
