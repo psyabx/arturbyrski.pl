@@ -140,7 +140,9 @@ def dane_gry(gra: dict) -> list[dict]:
         "@type": ["SoftwareApplication", "VideoGame"],
         "@id": url + "#gra",
         "name": pelna_nazwa(gra),
-        "alternateName": gra.get("nazwa_en") or gra["nazwa"],
+        # Inne nazwy (np. tytuł w Google Play) pomagają wyszukiwarkom i czatom AI połączyć stronę z kartą w sklepie.
+        "alternateName": ([gra.get("nazwa_en") or gra["nazwa"]] + gra["nazwy_inne"]
+                          if gra.get("nazwy_inne") else gra.get("nazwa_en") or gra["nazwa"]),
         "url": url,
         "description": s["opis"],
         "applicationCategory": s["kategoria"],
@@ -166,6 +168,7 @@ def dane_gry(gra: dict) -> list[dict]:
     sklep = link_sklepu(gra, "schema")
     if sklep:
         aplikacja["installUrl"] = sklep
+        aplikacja["sameAs"] = [sklep.split("&utm_")[0]]
     okruszki = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
@@ -174,7 +177,15 @@ def dane_gry(gra: dict) -> list[dict]:
             {"@type": "ListItem", "position": 2, "name": pelna_nazwa(gra), "item": url},
         ],
     }
-    return [aplikacja, okruszki]
+    wynik = [aplikacja, okruszki]
+    if gra.get("pytania"):
+        wynik.append({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": q["p"],
+                            "acceptedAnswer": {"@type": "Answer", "text": q["o"]}} for q in gra["pytania"]],
+        })
+    return wynik
 
 
 def meta_udostepniania(url: str, tytul: str, opis: str, obraz: str) -> str:
@@ -398,6 +409,28 @@ def strona_gry(gra: dict) -> str:
     if gra.get("cena"):
         czesci.append(f'<section id="cena"><div class="wrap waski"><h2>Ile to kosztuje</h2>'
                       f'{lista_notatek(gra["cena"])}</div></section>')
+
+    por = gra.get("porownanie")
+    if por:
+        nasza = ' class="nasza"'
+        naglowki = "".join(f'<th scope="col">{e(k)}</th>' for k in por["kolumny"])
+        wiersze = "".join(
+            f'<tr{nasza if i == 0 else ""}><th scope="row">{e(w[0])}</th>'
+            + "".join(f'<td data-etykieta="{e(n)}">{e(k)}</td>' for n, k in zip(por["kolumny"][1:], w[1:])) + "</tr>"
+            for i, w in enumerate(por["wiersze"]))
+        uwagi = "".join(f"<p>{e(u)}</p>" for u in por.get("uwagi", []))
+        czesci.append(
+            f'<section id="porownanie"><div class="wrap"><h2>{e(por["tytul"])}</h2>'
+            f'<p class="waski">{e(por["wstep"])}</p>'
+            f'<div class="tabela-przewin" role="region" aria-label="{e(por["tytul"])}" tabindex="0">'
+            f'<table class="porownanie"><thead><tr>{naglowki}</tr></thead><tbody>{wiersze}</tbody></table></div>'
+            f'<p class="cichy">Sprawdzone {e(data_pl(por["sprawdzono"]))} na podstawie {e(por["zrodlo"])}. '
+            f'Aplikacje się zmieniają, więc przed wyborem zajrzyj do aktualnego opisu w sklepie.</p>'
+            f'<div class="waski">{uwagi}</div></div></section>')
+
+    if gra.get("pytania"):
+        pyt = "".join(f'<details><summary>{e(q["p"])}</summary><p>{e(q["o"])}</p></details>' for q in gra["pytania"])
+        czesci.append(f'<section id="pytania"><div class="wrap waski"><h2>Częste pytania</h2>{pyt}</div></section>')
 
     if gra["wydania"]:
         wyd = []

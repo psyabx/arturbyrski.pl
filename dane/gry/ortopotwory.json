@@ -18,12 +18,12 @@
     "pierwsza kraina za darmo"
   ],
   "opis_krotki": {
-    "pl": "Gra do nauki ortografii: kilka minut dziennie, a trudne wyrazy z ó/u, rz/ż, ch/h, ą/ę i zmiękczeniami zostają w pamięci. Bez reklam, bez zbierania danych.",
-    "en": "A Polish spelling game: a few minutes a day, and tricky words with ó/u, rz/ż, ch/h, ą/ę and soft consonants stick. No ads, no data collection."
+    "pl": "Gra do nauki ortografii dla dzieci: kilka minut dziennie, a trudne wyrazy z ó/u, rz/ż, ch/h, ą/ę, zmiękczeniami i b/p, w/f zostają w pamięci. Bez reklam, bez zbierania danych.",
+    "en": "A Polish spelling game: a few minutes a day, and tricky words with ó/u, rz/ż, ch/h, ą/ę, soft consonants and voiced/voiceless pairs stick. No ads, no data collection."
   },
   "seo": {
     "tytul": "Ortopotwory: gra do nauki ortografii dla dzieci (ó/u, rz/ż, ch/h, ą/ę)",
-    "opis": "Ortografia dla dzieci 7–12 lat w formie gry: 5 krain, 425 wyrazów i 67 zdań do dyktanda. Kilka minut dziennie, bez reklam, offline. Pierwsza kraina za darmo.",
+    "opis": "Ortografia dla dzieci 7–12 lat w formie gry na Androida: 6 krain i ponad 450 wyrazów, lektor i powtórki. Bez reklam, offline. Pierwsza kraina za darmo.",
     "kategoria": "EducationalApplication",
     "tematy": [
       "ortografia",
@@ -36,20 +36,26 @@
       "ś czy si",
       "dyktando",
       "język polski",
-      "gra edukacyjna"
+      "gra edukacyjna",
+      "b czy p",
+      "w czy f",
+      "dysleksja",
+      "dysortografia"
     ]
   },
   "opis": {
     "pl": [
-      "Złośliwe potworki pomieszały litery w Słowolandii. Ósemka z bagna, Żarłok i Rzepek z wulkanu, Chochlik z kominów, Śnieżek ze Śnieżnej Groty i Bąbel z Bąblowego Jeziora podmieniają ó i u, rz i ż, ch i h, ś i si oraz ą i ę. Dziecko jako ortodetektyw łapie je, poprawiając wyrazy.",
+      "Ortopotwory to gra na Androida, w której dziecko uczy się polskiej ortografii. W Google Play znajdziesz ją pod nazwą „Ortografia dla dzieci: potwory”.",
+      "Złośliwe potworki pomieszały litery w Słowolandii. Ósemka z bagna, Żarłok i Rzepek z wulkanu, Chochlik z kominów, Śnieżek ze Śnieżnej Groty, Bąbel z Bąblowego Jeziora i Szeptek z Kanionu Echa podmieniają ó i u, rz i ż, ch i h, ś i si, ą i ę oraz litery, które słychać inaczej, niż się je pisze (b i p, w i f). Dziecko jako ortodetektyw łapie je, poprawiając wyrazy.",
       "Każdego dnia czeka krótka misja na około 8–10 minut: kilka minigier na przemian i pojedynek z Królem potworów. Każda kraina zaczyna się komiksem z regułą, a wyrazy wracają w powtórkach po 1, 3, 7, 14 i 30 dniach, żeby zostały w pamięci na dłużej.",
+      "Wszystko spina przygoda: ktoś rozsypał strony Wielkiej Księgi Słowolandii. Za każdego pokonanego Króla wraca jedna strona, mieszkańcy krain proszą o pomoc w dyktandzie, a w finale zamiast walki trzeba komuś pomóc.",
       "Gra nigdy nie pokazuje wyrazu z błędem. Brakująca litera to puste pole, a po odpowiedzi dziecko widzi tylko poprawną pisownię."
     ],
     "en": [
-      "Mischievous monsters have mixed up the letters in Wordland. The Eight from the swamp, the Glutton and Rzepek from the volcano, the Imp from the chimneys, Snowy from the Snow Cave and Bubble from Bubble Lake swap ó and u, rz and ż, ch and h, ś and si, and ą and ę. As a spelling detective, your child catches them by fixing the words.",
-      "Every day brings a short mission of about 8–10 minutes: a few alternating mini-games and a duel with the Monster King. Each land starts with a comic that explains the rule, and words come back for review after 1, 3, 7, 14 and 30 days so they stick.",
+      "Mischievous monsters have mixed up the letters in Wordland. Six lands cover ó and u, rz and ż, ch and h, ś and si, ą and ę, and letters that sound different from how they are written (b and p, w and f). As a spelling detective, your child catches the monsters by fixing the words.",
+      "Every day brings a short mission of about 8–10 minutes: a few alternating mini-games and a duel with the Monster King. Each land starts with a comic that explains the rule, and words come back for review after 1, 3, 7, 14 and 30 days so they stick. A narrator reads words, sentences and comics aloud.",
       "The game never shows a misspelled word. The missing letter is an empty box, and after answering the child only ever sees the correct spelling.",
-      "The first land is free. The full version, with all five lands, is a one-time purchase of 19.99 PLN behind a parental gate, with no subscription."
+      "The first land is free. The full version, with all six lands and any lands added later, is a one-time purchase of 19.99 PLN behind a parental gate, with no subscription. On Google Play the game is listed as “Ortografia dla dzieci: potwory”."
     ]
   },
   "zrzuty": [
@@ -58,8 +64,8 @@
       "szerokosc": 300,
       "wysokosc": 533,
       "opis": {
-        "pl": "Biuro detektywa i pięć krain",
-        "en": "Detective office and five lands"
+        "pl": "Biuro detektywa i mapa krain",
+        "en": "Detective office and the map of lands"
       }
     },
     {
@@ -139,20 +145,26 @@
     {
       "ikona": "🔍",
       "kolor": "f",
-      "tytul": "5 krain, 425 wyrazów",
-      "opis": "Bagno Ósemki (ó/u), Wulkan Żarłoka (rz/ż), Kominy Chochlika (ch/h), Śnieżna Grota (ś/si, ć/ci, ź/zi, ń/ni, dź/dzi) i Bąblowe Jezioro (ą/ę, om/on/em/en). Każda zaczyna się komiksem z regułą."
+      "tytul": "6 krain, ponad 450 wyrazów",
+      "opis": "Bagno Ósemki (ó/u), Wulkan Żarłoka (rz/ż), Kominy Chochlika (ch/h), Śnieżna Grota (ś/si, ć/ci, ź/zi, ń/ni, dź/dzi), Bąblowe Jezioro (ą/ę, om/on/em/en) i Kanion Echa (b/p, d/t, g/k, w/f, z/s, ż/sz). Każda zaczyna się komiksem z regułą."
     },
     {
       "ikona": "🎮",
       "kolor": "r",
       "tytul": "Minigry na zmianę",
-      "opis": "Pułapka, Lupa i Labirynt na przemian, a na koniec misji pojedynek z Królem potworów."
+      "opis": "Pułapka, Lupa i Labirynt na przemian, a na koniec misji pojedynek z Królem potworów, w którym pomaga zwierzak detektywa."
     },
     {
       "ikona": "📝",
       "kolor": "s",
       "tytul": "Dyktando potwora",
-      "opis": "67 zdań czytanych przez lektora. Dziecko uzupełnia brakujące litery w całym zdaniu."
+      "opis": "Lektor czyta zdanie, a dziecko uzupełnia brakujące litery, jak w szkolnym dyktandzie."
+    },
+    {
+      "ikona": "📖",
+      "kolor": "r",
+      "tytul": "Przygoda z Księgą",
+      "opis": "Za każdego Króla wraca strona Wielkiej Księgi, a mieszkańcy krain proszą o pomoc. Lektor czyta komiksy i sceny opowieści."
     },
     {
       "ikona": "✋",
@@ -161,10 +173,16 @@
       "opis": "Po błędzie dziecko obrysowuje wyraz palcem, a lektor go czyta. Ruch, wzrok i słuch razem."
     },
     {
+      "ikona": "🏅",
+      "kolor": "m",
+      "tytul": "Odznaki i cel dnia",
+      "opis": "15 odznak, które nigdy nie znikają. Cel dnia to 1 lub 2 misje, a rodzic może ustawić dni odpoczynku."
+    },
+    {
       "ikona": "🕵️",
       "kolor": "f",
       "tytul": "Własny detektyw",
-      "opis": "Wygląd, zwierzak, baza złapanych potworów i biuro z ozdobami za gwiazdki."
+      "opis": "Detektyw z kreatora, zwierzak, szafa ze strojami i biuro z ozdobami za gwiazdki."
     },
     {
       "ikona": "🌱",
@@ -177,6 +195,8 @@
     "Bez reklam, bez kont i bez zbierania danych. Gra działa offline i nie prosi o dostęp do zdjęć, mikrofonu, kontaktów ani lokalizacji.",
     "Działa na telefonie dziecka z kontrolą rodzicielską Family Link: limity czasu ekranu działają jak w innych aplikacjach, a zakup przez Google Play rodzic może zatwierdzić w Family Link.",
     "Strefa dla rodzica za bramką: raport postępów w każdej krainie i najtrudniejsze wyrazy. Wszystko liczone na telefonie.",
+    "Na jednym telefonie mogą grać do 4 dzieci, każde z własnym detektywem i postępem.",
+    "Gra nie zastępuje terapii, ale sprawdza się jako codzienne ćwiczenia dla dzieci z dysleksją i dysortografią: lektor czyta na głos, po błędzie dziecko obrysowuje wyraz palcem, a błędnej pisowni nigdy nie widać.",
     "Gwiazdki są za dokładność, nie za szybkość. Ozdoby kupuje się za gwiazdki, bez prawdziwych pieniędzy i bez losowania.",
     "Detektyw ma tylko imię, bez nazwiska i zdjęcia. Akta sprawy dla starszych dzieci (10–12 lat) uczą uzasadniać pisownię regułą."
   ],
@@ -228,7 +248,113 @@
   ],
   "cena": [
     "Pierwsza kraina, Bagno Ósemki (ó/u), jest za darmo i bez limitu czasu.",
-    "Pełna wersja otwiera pozostałe krainy: Wulkan Żarłoka, Kominy Chochlika, Śnieżną Grotę i Bąblowe Jezioro. To jednorazowy zakup za 19,99 zł, bez subskrypcji i bez waluty w grze.",
+    "Pełna wersja otwiera pozostałe krainy: Wulkan Żarłoka, Kominy Chochlika, Śnieżną Grotę, Bąblowe Jezioro i Kanion Echa, a także każdą krainę dodaną w przyszłych aktualizacjach, bez dopłat. To jednorazowy zakup za 19,99 zł, bez subskrypcji i bez waluty w grze.",
     "Zakup jest tylko w strefie rodzica, za bramką, więc dziecko nie kupi niczego przypadkiem. Jeśli telefon dziecka jest pod kontrolą Family Link, zakup możesz dodatkowo zatwierdzać w Family Link."
+  ],
+  "nazwy_inne": [
+    "Ortografia dla dzieci: potwory"
+  ],
+  "porownanie": {
+    "tytul": "Ortopotwory a inne aplikacje do ortografii",
+    "wstep": "Rodzice często pytają, czym Ortopotwory różnią się od innych polskich aplikacji do ortografii. Poniżej uczciwe zestawienie najczęściej polecanych aplikacji na Androida. Każda ma inne mocne strony, więc wybierz tę, która pasuje do Twojego dziecka.",
+    "sprawdzono": "2026-12-22",
+    "zrodlo": "opisów i kart aplikacji w polskim Google Play",
+    "kolumny": [
+      "Aplikacja",
+      "Cena",
+      "Reklamy",
+      "Co jest w środku (wg opisu w sklepie)",
+      "Dla kogo (wg opisu)"
+    ],
+    "wiersze": [
+      [
+        "Ortopotwory (w sklepie: Ortografia dla dzieci: potwory)",
+        "Pierwsza kraina za darmo, pełna wersja jednorazowo 19,99 zł",
+        "Bez reklam",
+        "Ponad 450 wyrazów w 6 krainach, dyktando z lektorem, powtórki po 1, 3, 7, 14 i 30 dniach, przygoda z fabułą",
+        "7–12 lat, klasy 1–3 i starsze do powtórki"
+      ],
+      [
+        "Ortuś – ortografia dla dzieci",
+        "Za darmo",
+        "Tak, niespersonalizowane",
+        "4500 wyrazów, 13 trybów (też pisownia „nie”, wielka litera, przecinki), 360 dyktand czytanych na głos, tygodniowy ranking",
+        "Klasy 1–6"
+      ],
+      [
+        "Ortografia PL (RUNCODE)",
+        "Część za darmo, pełna wersja w abonamencie miesięcznym albo jednorazowo",
+        "Bez reklam",
+        "Ponad 1800 słów w 20 poziomach, pojedynki ze smokami, 50 dyktand z oceną od 1 do 6",
+        "Dzieci (opis nie podaje klas)"
+      ],
+      [
+        "Ortografia dla Dzieci (IGX)",
+        "11,99 zł za pobranie",
+        "Bez reklam",
+        "641 wyrazów z ó/u, rz/ż i ch/h, 20 dyktand, statystyki dla rodzica, bez presji czasu",
+        "Dzieci zaczynające naukę ortografii"
+      ],
+      [
+        "Ortografia dla dzieci: Ó czy U",
+        "Część za darmo, reszta w zakupie w aplikacji",
+        "Bez reklam",
+        "Ponad 300 słów, lektor czyta każde słowo, powtórki po 1, 3 i 7 dniach, naklejki",
+        "6–8 lat, zerówka do klasy 2"
+      ],
+      [
+        "Ortografia PL (MB4ANDROID)",
+        "Za darmo",
+        "Tak",
+        "Prezentacje zasad, częstsze powtórki słów z błędami, wymowa słów",
+        "Uczniowie i dorośli"
+      ]
+    ],
+    "uwagi": [
+      "Jeśli dziecko potrzebuje już teraz pisowni „nie”, wielkiej litery albo przecinków, Ortopotwory jeszcze tego nie mają. Jeśli chcesz krótkich, spokojnych misji bez reklam, rankingów i abonamentu, z przygodą, która zachęca do powrotu, Ortopotwory są zrobione właśnie po to.",
+      "Ortopotwory działają tylko na Androidzie. Na iPhone'a i w przeglądarce gry na razie nie ma."
+    ]
+  },
+  "pytania": [
+    {
+      "p": "Czym są Ortopotwory?",
+      "o": "To gra na telefon i tablet z Androidem, w której dzieci w wieku 7–12 lat ćwiczą polską ortografię. Dziecko jako detektyw łapie potwory, które pomieszały litery, i poprawia wyrazy w krótkich misjach. W Google Play gra nazywa się „Ortografia dla dzieci: potwory”, a jej wydawcą jest abx (Artur Byrski Link Technologies)."
+    },
+    {
+      "p": "Jakiej ortografii uczy gra?",
+      "o": "Sześć krain to sześć tematów: ó i u, rz i ż, ch i h, zmiękczenia (ś i si, ć i ci, ź i zi, ń i ni, dź i dzi), ą i ę razem z om, on, em i en oraz litery, które słychać inaczej, niż się je pisze (b i p, d i t, g i k, w i f, z i s, ż i sz). Razem to ponad 450 wyrazów."
+    },
+    {
+      "p": "Czy gra nadaje się dla dziecka z dysleksją lub dysortografią?",
+      "o": "Gra nie zastępuje terapii, ale dobrze sprawdza się jako codzienne ćwiczenia. Lektor czyta wyrazy, zdania i komiksy na głos, po błędzie dziecko obrysowuje wyraz palcem, a gra nigdy nie pokazuje błędnej pisowni, więc w pamięci zostaje tylko poprawna. Misje są krótkie, bez kar za błędy, bez serc i bez rankingów."
+    },
+    {
+      "p": "Ile kosztuje gra i czy jest abonament?",
+      "o": "Pierwsza kraina, Bagno Ósemki (ó i u), jest za darmo i bez limitu czasu. Pełna wersja to jednorazowy zakup za 19,99 zł, który otwiera wszystkie pozostałe krainy i te dodane w przyszłości. Nie ma abonamentu ani innych płatności, a zakup jest tylko w strefie rodzica, za bramką."
+    },
+    {
+      "p": "Czy w grze są reklamy i czy zbiera dane dziecka?",
+      "o": "Nie. Gra nie ma reklam, kont ani analityki i nie zbiera danych. Postęp zapisuje się tylko na telefonie. Gra nie prosi o dostęp do zdjęć, mikrofonu, kontaktów ani lokalizacji."
+    },
+    {
+      "p": "Czy gra działa bez internetu?",
+      "o": "Tak. Internet jest potrzebny tylko do pobrania gry i do zakupu pełnej wersji w Google Play."
+    },
+    {
+      "p": "Ile czasu dziennie dziecko spędza w grze?",
+      "o": "Jedna misja trwa około 8–10 minut. Cel dnia to 1 lub 2 misje, a w strefie rodzica można ustawić dni odpoczynku. Przerwa w graniu niczego dziecku nie zabiera."
+    },
+    {
+      "p": "Jak gra pomaga zapamiętać pisownię?",
+      "o": "Każda kraina zaczyna się krótkim komiksem z regułą. Wyrazy wracają w powtórkach po 1, 3, 7, 14 i 30 dniach, a te, które sprawiły kłopot, już następnego dnia. W minigrze Lupa dziecko szuka wyrazu z rodziny, który zdradza pisownię (stół, bo stoły), a starsze dzieci w aktach sprawy wskazują regułę."
+    },
+    {
+      "p": "Czy gra jest na iPhone'a albo na komputer?",
+      "o": "Na razie nie. Ortopotwory są dostępne tylko w Google Play na telefony i tablety z Androidem."
+    },
+    {
+      "p": "Czy może grać kilkoro dzieci na jednym telefonie?",
+      "o": "Tak. Na jednym telefonie można założyć do 4 profili, każde dziecko ma własnego detektywa i własne postępy."
+    }
   ]
 }
