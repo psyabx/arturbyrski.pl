@@ -6,8 +6,8 @@
   "language": "pl",
   "items": [
     {
-      "id": "ortopotwory-1.5-164",
-      "url": "https://arturbyrski.pl/gry/ortopotwory/#v1.5-164",
+      "id": "ortopotwory-1.5-166",
+      "url": "https://arturbyrski.pl/gry/ortopotwory/#v1.5-166",
       "title": "Ortopotwory 1.5",
       "content_text": "• Obóz Przyjaciół: złapane potwory mieszkają w obozie i rosną, gdy dziecko ćwiczy ich wyrazy.\n• Codzienna zabawa z potworem i list z dalszym ciągiem opowieści.\n• Można grać dziewczynką detektywką.\n• Przycisk „Przerwa”: wyjście z misji w każdej chwili i powrót do niej.\n• Biuro z przedmiotami do odkrycia i książkami z obrazkami.\n• Nowa, malowana grafika. Lektor czyta zdanie po zdaniu.\n• Pełna wersja otwiera od razu wszystkie krainy.",
       "date_published": "2026-12-24T12:00:00+00:00",
@@ -19,7 +19,7 @@
       "_wydanie": {
         "gra": "ortopotwory",
         "wersja": "1.5",
-        "kod": 164,
+        "kod": 166,
         "sciezka": "production",
         "publiczne": true,
         "notatki": {
