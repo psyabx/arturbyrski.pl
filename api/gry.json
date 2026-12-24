@@ -15,91 +15,141 @@
       "google_play": "https://play.google.com/store/apps/details?id=com.psyabx.ortopotwory&utm_source=arturbyrski.pl&utm_medium=strona&utm_campaign=api",
       "polityka_prywatnosci": "https://arturbyrski.pl/polityka-prywatnosci-ortopotwory.html",
       "opis_krotki": {
-        "pl": "Gra do nauki ortografii dla dzieci: kilka minut dziennie, a trudne wyrazy z ó/u, rz/ż, ch/h, ą/ę, zmiękczeniami i b/p, w/f zostają w pamięci. Bez reklam, bez zbierania danych.",
-        "en": "A Polish spelling game: a few minutes a day, and tricky words with ó/u, rz/ż, ch/h, ą/ę, soft consonants and voiced/voiceless pairs stick. No ads, no data collection."
+        "pl": "Gra do nauki ortografii dla dzieci: kilka minut dziennie, a trudne wyrazy z ó/u, rz/ż, ch/h, ą/ę, zmiękczeniami i b/p, w/f zostają w pamięci. Złapane potwory rosną w Obozie Przyjaciół. Bez reklam, bez zbierania danych.",
+        "en": "A Polish spelling game: a few minutes a day, and tricky words with ó/u, rz/ż, ch/h, ą/ę, soft consonants and voiced/voiceless pairs stick. Caught monsters grow in the Friends' Camp. No ads, no data collection."
       },
       "opis": {
         "pl": [
           "Ortopotwory to gra na Androida, w której dziecko uczy się polskiej ortografii. W Google Play znajdziesz ją pod nazwą „Ortografia dla dzieci: potwory”.",
-          "Złośliwe potworki pomieszały litery w Słowolandii. Ósemka z bagna, Żarłok i Rzepek z wulkanu, Chochlik z kominów, Śnieżek ze Śnieżnej Groty, Bąbel z Bąblowego Jeziora i Szeptek z Kanionu Echa podmieniają ó i u, rz i ż, ch i h, ś i si, ą i ę oraz litery, które słychać inaczej, niż się je pisze (b i p, w i f). Dziecko jako ortodetektyw łapie je, poprawiając wyrazy.",
+          "Złośliwe potworki pomieszały litery w Słowolandii. Ósemka z bagna, Żarłok i Rzepek z wulkanu, Chochlik z kominów, Śnieżek ze Śnieżnej Groty, Bąbel z Bąblowego Jeziora i Szeptek z Kanionu Echa podmieniają ó i u, rz i ż, ch i h, ś i si, ą i ę oraz litery, które słychać inaczej, niż się je pisze (b i p, w i f). Dziecko jako ortodetektyw albo ortodetektywka łapie je, poprawiając wyrazy.",
           "Każdego dnia czeka krótka misja na około 8–10 minut: kilka minigier na przemian i pojedynek z Królem potworów. Każda kraina zaczyna się komiksem z regułą, a wyrazy wracają w powtórkach po 1, 3, 7, 14 i 30 dniach, żeby zostały w pamięci na dłużej.",
+          "Złapane potwory nie siedzą w klatkach. Zamieszkują Obóz Przyjaciół i rosną, gdy dziecko powtarza ich wyrazy w spokojnej zabawie z potworem. Razem budują ognisko i domki, a każdego dnia przychodzi list z dalszym ciągiem opowieści.",
           "Wszystko spina przygoda: ktoś rozsypał strony Wielkiej Księgi Słowolandii. Za każdego pokonanego Króla wraca jedna strona, mieszkańcy krain proszą o pomoc w dyktandzie, a w finale zamiast walki trzeba komuś pomóc.",
-          "Gra nigdy nie pokazuje wyrazu z błędem. Brakująca litera to puste pole, a po odpowiedzi dziecko widzi tylko poprawną pisownię."
+          "Gra nigdy nie pokazuje wyrazu z błędem. Brakująca litera to puste pole, a po odpowiedzi dziecko widzi tylko poprawną pisownię.",
+          "Misję można w każdej chwili przerwać przyciskiem „Przerwa” i wrócić do niej z biura albo z obozu, więc kilka minut przed wyjściem z domu też wystarczy."
         ],
         "en": [
-          "Mischievous monsters have mixed up the letters in Wordland. Six lands cover ó and u, rz and ż, ch and h, ś and si, ą and ę, and letters that sound different from how they are written (b and p, w and f). As a spelling detective, your child catches the monsters by fixing the words.",
+          "Mischievous monsters have mixed up the letters in Wordland. Six lands cover ó and u, rz and ż, ch and h, ś and si, ą and ę, and letters that sound different from how they are written (b and p, w and f). As a spelling detective (a boy or a girl), your child catches the monsters by fixing the words.",
           "Every day brings a short mission of about 8–10 minutes: a few alternating mini-games and a duel with the Monster King. Each land starts with a comic that explains the rule, and words come back for review after 1, 3, 7, 14 and 30 days so they stick. A narrator reads words, sentences and comics aloud.",
+          "Caught monsters are not locked up. They move into the Friends' Camp and grow as the child practises their words in a calm game with each monster. A new letter with the next part of the story arrives every day, and a “Break” button lets the child stop a mission at any moment and come back to it later.",
           "The game never shows a misspelled word. The missing letter is an empty box, and after answering the child only ever sees the correct spelling.",
-          "The first land is free. The full version, with all six lands and any lands added later, is a one-time purchase of 19.99 PLN behind a parental gate, with no subscription. On Google Play the game is listed as “Ortografia dla dzieci: potwory”."
+          "The first land is free. The full version opens all six lands right away, plus any lands added later, as a one-time purchase of 19.99 PLN behind a parental gate, with no subscription. On Google Play the game is listed as “Ortografia dla dzieci: potwory”."
         ]
       },
       "okladka": "https://arturbyrski.pl/img/gry/ortopotwory/okladka.jpg",
       "zrzuty": [
         {
-          "url": "https://arturbyrski.pl/img/gry/ortopotwory/1-biuro.jpg",
+          "url": "https://arturbyrski.pl/img/gry/ortopotwory/01-pulapka.jpg",
           "opis": {
-            "pl": "Biuro detektywa i mapa krain",
-            "en": "Detective office and the map of lands"
+            "pl": "Pułapka: ó czy u, spokojnie i bez pośpiechu",
+            "en": "Trap: ó or u, calmly and without a timer"
           }
         },
         {
-          "url": "https://arturbyrski.pl/img/gry/ortopotwory/2-pulapka.jpg",
+          "url": "https://arturbyrski.pl/img/gry/ortopotwory/02-lupa.jpg",
           "opis": {
-            "pl": "Pułapka: ó czy u, zanim potwór wpadnie do bagna",
-            "en": "Trap: ó or u before the monster falls into the swamp"
+            "pl": "Lupa: wyraz z rodziny zdradza literę (stół, bo stoły)",
+            "en": "Magnifier: a related word gives the letter away"
           }
         },
         {
-          "url": "https://arturbyrski.pl/img/gry/ortopotwory/3-lupa.jpg",
-          "opis": {
-            "pl": "Lupa: znajdź zdrajcę z rodziny wyrazów",
-            "en": "Magnifier: find the traitor in a word family"
-          }
-        },
-        {
-          "url": "https://arturbyrski.pl/img/gry/ortopotwory/4-labirynt.jpg",
-          "opis": {
-            "pl": "Labirynt: wybierz drzwi z dobrą literą",
-            "en": "Maze: pick the door with the right letter"
-          }
-        },
-        {
-          "url": "https://arturbyrski.pl/img/gry/ortopotwory/5-dyktando.jpg",
+          "url": "https://arturbyrski.pl/img/gry/ortopotwory/03-dyktando.jpg",
           "opis": {
             "pl": "Dyktando potwora: lektor czyta zdanie",
             "en": "Monster dictation: the narrator reads a sentence"
           }
         },
         {
-          "url": "https://arturbyrski.pl/img/gry/ortopotwory/6-mapa.jpg",
+          "url": "https://arturbyrski.pl/img/gry/ortopotwory/04-oboz.jpg",
           "opis": {
-            "pl": "Mapa krainy: ścieżka do zamku Króla",
-            "en": "Land map: the path to the King’s castle"
+            "pl": "Obóz Przyjaciół: tu mieszkają złapane potwory",
+            "en": "Friends' Camp: home of the caught monsters"
           }
         },
         {
-          "url": "https://arturbyrski.pl/img/gry/ortopotwory/7-krol.jpg",
+          "url": "https://arturbyrski.pl/img/gry/ortopotwory/05-przyjaciel.jpg",
           "opis": {
-            "pl": "Pojedynek z Jeziornym Królem: ą czy ę",
-            "en": "Duel with the Lake King: ą or ę"
+            "pl": "Zabawa z potworem to powtórka jego wyrazów",
+            "en": "Playing with a monster reviews its words"
           }
         },
         {
-          "url": "https://arturbyrski.pl/img/gry/ortopotwory/8-baza.jpg",
+          "url": "https://arturbyrski.pl/img/gry/ortopotwory/06-list.jpg",
           "opis": {
-            "pl": "Baza potworów: kartoteka złapanych wyrazów",
-            "en": "Monster base: catalogue of caught words"
+            "pl": "Codzienny list z dalszym ciągiem opowieści",
+            "en": "A daily letter with the next part of the story"
           }
         },
         {
-          "url": "https://arturbyrski.pl/img/gry/ortopotwory/9-biuro-ozdoby.jpg",
+          "url": "https://arturbyrski.pl/img/gry/ortopotwory/07-ekran-glowny.jpg",
           "opis": {
-            "pl": "Ozdoby do biura za gwiazdki, bez prawdziwych pieniędzy",
-            "en": "Office decorations for stars, no real money"
+            "pl": "Ekran detektywki: krainy, obóz, Księga i biuro",
+            "en": "Detective screen: lands, camp, Book and office"
+          }
+        },
+        {
+          "url": "https://arturbyrski.pl/img/gry/ortopotwory/08-detektywka.jpg",
+          "opis": {
+            "pl": "Detektyw albo detektywka: dziecko wybiera",
+            "en": "Boy or girl detective: the child chooses"
+          }
+        },
+        {
+          "url": "https://arturbyrski.pl/img/gry/ortopotwory/09-mapa-kanion.jpg",
+          "opis": {
+            "pl": "Mapa Kanionu Echa: droga do zamku Króla",
+            "en": "Echo Canyon map: the path to the King’s castle"
+          }
+        },
+        {
+          "url": "https://arturbyrski.pl/img/gry/ortopotwory/10-krol.jpg",
+          "opis": {
+            "pl": "Pojedynek ze Skalnym Królem: b czy p",
+            "en": "Duel with the Rock King: b or p"
+          }
+        },
+        {
+          "url": "https://arturbyrski.pl/img/gry/ortopotwory/11-biuro.jpg",
+          "opis": {
+            "pl": "Biuro z przedmiotami do odkrycia",
+            "en": "An office full of things to discover"
+          }
+        },
+        {
+          "url": "https://arturbyrski.pl/img/gry/ortopotwory/12-postepy.jpg",
+          "opis": {
+            "pl": "Strefa rodzica: postępy w każdej krainie",
+            "en": "Parent zone: progress in every land"
           }
         }
       ],
-      "najnowsze_wydanie": null
+      "najnowsze_wydanie": {
+        "id": "ortopotwory-1.5-164",
+        "wersja": "1.5",
+        "kod": 164,
+        "data": "2027-01-07",
+        "sciezka": "production",
+        "notatki": {
+          "pl": [
+            "Obóz Przyjaciół: złapane potwory mieszkają w obozie i rosną, gdy dziecko ćwiczy ich wyrazy.",
+            "Codzienna zabawa z potworem i list z dalszym ciągiem opowieści.",
+            "Można grać dziewczynką detektywką.",
+            "Przycisk „Przerwa”: wyjście z misji w każdej chwili i powrót do niej.",
+            "Biuro z przedmiotami do odkrycia i książkami z obrazkami.",
+            "Nowa, malowana grafika. Lektor czyta zdanie po zdaniu.",
+            "Pełna wersja otwiera od razu wszystkie krainy."
+          ],
+          "en": [
+            "Friends' Camp: caught monsters live in a camp and grow as the child practises their words.",
+            "Daily play with a monster and a letter with the next part of the story.",
+            "Play as a girl detective.",
+            "A “Break” button: leave a mission at any time and come back to it.",
+            "An office with items to discover and picture books.",
+            "New painted art. The narrator reads sentence by sentence.",
+            "The full version opens all lands right away."
+          ]
+        }
+      }
     },
     {
       "slug": "szlafmyce",

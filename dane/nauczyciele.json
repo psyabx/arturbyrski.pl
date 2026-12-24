@@ -9,34 +9,110 @@
   "podtytul": "Pomóż nam sprawdzić, jak gra wspierająca ćwiczenie polskiej ortografii sprawdza się w pracy z dziećmi.",
   "seo": {
     "tytul": "Ortopotwory dla nauczycieli i terapeutów: bezpłatne testy gry do ortografii",
-    "opis": "Gra do ćwiczenia polskiej ortografii dla dzieci 7–12 lat (ó/u, rz/ż, ch/h, ą/ę, zmiękczenia). Nauczycielom i terapeutom pedagogicznym bezpłatnie udostępniamy pełną wersję w zamian za szczerą opinię."
+    "opis": "Gra do ćwiczenia polskiej ortografii dla dzieci 7–12 lat (ó/u, rz/ż, ch/h, ą/ę, zmiękczenia, b/p, w/f). Nauczycielom i terapeutom pedagogicznym bezpłatnie udostępniamy pełną wersję w zamian za szczerą opinię."
   },
   "wstep": "Ortopotwory to gra na Androida dla dzieci w wieku 7–12 lat. Dziecko jako detektyw łapie potwory, które pomieszały litery, i w krótkich misjach ćwiczy pisownię trudnych wyrazów. Gra działa bez internetu, nie ma reklam i nie zbiera danych.",
-  "znaczki": ["dla dzieci 7–12 lat", "Android", "bez reklam", "offline"],
+  "znaczki": [
+    "dla dzieci 7–12 lat",
+    "Android",
+    "bez reklam",
+    "offline"
+  ],
   "zakres_tytul": "Zakres ćwiczeń",
-  "zakres_wstep": "Każda kraina to jedna trudność ortograficzna. Razem 425 wyrazów i 67 zdań do dyktanda czytanych przez lektora.",
+  "zakres_wstep": "Każda kraina to jedna trudność ortograficzna. Razem ponad 450 wyrazów w 6 krainach i 77 zdań do dyktanda czytanych przez lektora. W pełnej wersji wszystkie krainy są otwarte od razu, więc łatwo wybrać tę, nad którą dziecko akurat pracuje.",
   "zakres": [
-    {"ikona": "ó/u", "kolor": "f", "tytul": "ó czy u", "opis": "Bagno Ósemki: wymiana ó na o, e, a oraz zakończenia -ów, -ówka, -ówna. W wersji bezpłatnej."},
-    {"ikona": "rz/ż", "kolor": "r", "tytul": "rz czy ż", "opis": "Wulkan Żarłoka: rz wymienne na r, ż wymienne na g, dz, h, s, z i wyrazy do zapamiętania."},
-    {"ikona": "ch/h", "kolor": "s", "tytul": "ch czy h", "opis": "Kominy Chochlika: h wymienne na g, ż, z, ch na końcu wyrazów i wyrazy do zapamiętania."},
-    {"ikona": "ą/ę", "kolor": "m", "tytul": "ą czy ę", "opis": "Bąblowe Jezioro: ą i ę oraz om, on, em, en przed spółgłoskami."},
-    {"ikona": "ś/si", "kolor": "f", "tytul": "Zmiękczenia", "opis": "Śnieżna Grota: ś czy si, ć czy ci, ź czy zi, ń czy ni, dź czy dzi."}
+    {
+      "ikona": "ó/u",
+      "kolor": "f",
+      "tytul": "ó czy u",
+      "opis": "Bagno Ósemki: wymiana ó na o, e, a oraz zakończenia -ów, -ówka, -ówna. W wersji bezpłatnej."
+    },
+    {
+      "ikona": "rz/ż",
+      "kolor": "r",
+      "tytul": "rz czy ż",
+      "opis": "Wulkan Żarłoka: rz wymienne na r, ż wymienne na g, dz, h, s, z i wyrazy do zapamiętania."
+    },
+    {
+      "ikona": "ch/h",
+      "kolor": "s",
+      "tytul": "ch czy h",
+      "opis": "Kominy Chochlika: h wymienne na g, ż, z, ch na końcu wyrazów i wyrazy do zapamiętania."
+    },
+    {
+      "ikona": "ą/ę",
+      "kolor": "m",
+      "tytul": "ą czy ę",
+      "opis": "Bąblowe Jezioro: ą i ę oraz om, on, em, en przed spółgłoskami."
+    },
+    {
+      "ikona": "ś/si",
+      "kolor": "f",
+      "tytul": "Zmiękczenia",
+      "opis": "Śnieżna Grota: ś czy si, ć czy ci, ź czy zi, ń czy ni, dź czy dzi."
+    },
+    {
+      "ikona": "b/p",
+      "kolor": "r",
+      "tytul": "Słyszę inaczej, piszę inaczej",
+      "opis": "Kanion Echa: b czy p, d czy t, g czy k, w czy f, z czy s, ż czy sz na końcu i w środku wyrazu (chleb, bo chleby)."
+    }
   ],
   "wyjasnienia": "Po każdej odpowiedzi dziecko widzi poprawną pisownię i krótkie wyjaśnienie: regułę albo wyraz z tej samej rodziny, np. „stół, bo stoły”. Po błędnej odpowiedzi obrysowuje wyraz palcem, a lektor go czyta. Gra nigdy nie pokazuje wyrazu z błędem.",
   "zastosowania_tytul": "Dla kogo?",
   "zastosowania": [
-    {"ikona": "🏠", "kolor": "s", "tytul": "Samodzielne ćwiczenia w domu", "opis": "Jedna misja trwa około 8–10 minut. Dziecko może grać samo, a rodzic widzi postępy w strefie rodzica."},
-    {"ikona": "🔁", "kolor": "f", "tytul": "Dodatkowe utrwalanie ortografii", "opis": "Wyrazy wracają w powtórkach po 1, 3, 7, 14 i 30 dniach, a wyraz z błędem już następnego dnia."},
-    {"ikona": "⏱️", "kolor": "m", "tytul": "Krótkie aktywności edukacyjne", "opis": "Pojedyncza minigra albo dyktando zajmuje kilka minut, więc łatwo ją wpleść w zajęcia."},
-    {"ikona": "🧩", "kolor": "r", "tytul": "Materiał uzupełniający", "opis": "Jako dodatek do pracy pedagogicznej, gdy dziecko potrzebuje więcej ćwiczeń z konkretną trudnością."}
+    {
+      "ikona": "🏠",
+      "kolor": "s",
+      "tytul": "Samodzielne ćwiczenia w domu",
+      "opis": "Jedna misja trwa około 8–10 minut. Dziecko może grać samo, a rodzic widzi postępy w strefie rodzica."
+    },
+    {
+      "ikona": "🔁",
+      "kolor": "f",
+      "tytul": "Dodatkowe utrwalanie ortografii",
+      "opis": "Wyrazy wracają w powtórkach po 1, 3, 7, 14 i 30 dniach, a wyraz z błędem już następnego dnia. Powtórki to zabawa ze złapanym potworem, który rośnie razem z postępami dziecka."
+    },
+    {
+      "ikona": "⏱️",
+      "kolor": "m",
+      "tytul": "Krótkie aktywności edukacyjne",
+      "opis": "Pojedyncza minigra albo dyktando zajmuje kilka minut, a przycisk „Przerwa” pozwala zakończyć misję w dowolnym momencie, więc łatwo ją wpleść w zajęcia."
+    },
+    {
+      "ikona": "🧩",
+      "kolor": "r",
+      "tytul": "Materiał uzupełniający",
+      "opis": "Jako dodatek do pracy pedagogicznej, gdy dziecko potrzebuje więcej ćwiczeń z konkretną trudnością."
+    }
   ],
   "zastrzezenie": "Ortopotwory to gra do ćwiczenia ortografii, a nie certyfikowane narzędzie terapeutyczne. Nie diagnozuje i nie leczy dysleksji ani dysortografii, a jej skuteczność nie została zbadana. Właśnie dlatego prosimy specjalistów o opinie.",
   "prywatnosc_tytul": "Bezpieczeństwo i prywatność",
   "prywatnosc": [
-    {"ikona": "🚫", "kolor": "r", "tytul": "Brak reklam", "opis": "W grze nie ma reklam, losowania nagród ani subskrypcji."},
-    {"ikona": "📴", "kolor": "f", "tytul": "Działa bez internetu", "opis": "Do grania nie potrzeba połączenia z internetem. Gra nie prosi o dostęp do mikrofonu, kamery, kontaktów ani lokalizacji."},
-    {"ikona": "🔒", "kolor": "m", "tytul": "Gra nie zbiera danych", "opis": "Bez kont i bez wysyłania danych. Postępy i imię detektywa zostają w pamięci telefonu. Ewentualny zakup obsługuje Google Play. Gra działa też pod kontrolą rodzicielską Family Link."},
-    {"ikona": "📊", "kolor": "s", "tytul": "Raport postępów dla rodzica", "opis": "Strefa rodzica za bramką pokazuje postępy w każdej krainie i najtrudniejsze wyrazy. Raport liczy się na telefonie i nigdzie nie jest wysyłany."}
+    {
+      "ikona": "🚫",
+      "kolor": "r",
+      "tytul": "Brak reklam",
+      "opis": "W grze nie ma reklam, losowania nagród ani subskrypcji."
+    },
+    {
+      "ikona": "📴",
+      "kolor": "f",
+      "tytul": "Działa bez internetu",
+      "opis": "Do grania nie potrzeba połączenia z internetem. Gra nie prosi o dostęp do mikrofonu, kamery, kontaktów ani lokalizacji."
+    },
+    {
+      "ikona": "🔒",
+      "kolor": "m",
+      "tytul": "Gra nie zbiera danych",
+      "opis": "Bez kont i bez wysyłania danych. Postępy i imię detektywa zostają w pamięci telefonu. Ewentualny zakup obsługuje Google Play. Gra działa też pod kontrolą rodzicielską Family Link."
+    },
+    {
+      "ikona": "📊",
+      "kolor": "s",
+      "tytul": "Raport postępów dla rodzica",
+      "opis": "Strefa rodzica za bramką pokazuje postępy w każdej krainie i najtrudniejsze wyrazy. Raport liczy się na telefonie i nigdzie nie jest wysyłany."
+    }
   ],
   "testy_tytul": "Pomóż nam rozwijać Ortopotwory",
   "testy_tekst": "Szukamy nauczycieli i terapeutów pedagogicznych, którzy zechcą przetestować grę i podzielić się szczerą opinią. Zainteresowanym specjalistom bezpłatnie udostępniamy pełną wersję. Zależy nam również na uwagach krytycznych.",
@@ -47,7 +123,13 @@
     "Zagraj około 10 minut, najlepiej jedną misję w wybranej krainie.",
     "Wypełnij krótką ankietę na dole tej strony."
   ],
-  "role": ["nauczyciel", "terapeuta pedagogiczny", "pedagog", "rodzic", "inna"],
+  "role": [
+    "nauczyciel",
+    "terapeuta pedagogiczny",
+    "pedagog",
+    "rodzic",
+    "inna"
+  ],
   "rodo": {
     "administrator": "Artur Byrski Link Technologies, ul. Kościelna 49, 34-100 Witanowice, NIP 5512278698",
     "zgloszenie": [
@@ -64,8 +146,28 @@
   "opinia_tytul": "Opinia po teście",
   "opinia_wstep": "Po przetestowaniu gry daj nam znać, co myślisz. Trzy krótkie pytania, około 2 minut.",
   "pytania": [
-    {"pole": "zrozumiale", "tekst": "Czy ćwiczenia są zrozumiałe dla dzieci w wieku 7–12 lat?", "odpowiedzi": ["Tak", "Raczej tak", "Raczej nie", "Nie", "Trudno powiedzieć"]},
-    {"pole": "wykorzystanie", "tekst": "Czy widzisz możliwość wykorzystania gry w pracy edukacyjnej?", "odpowiedzi": ["Tak", "Raczej tak", "Raczej nie", "Nie", "Trudno powiedzieć"]}
+    {
+      "pole": "zrozumiale",
+      "tekst": "Czy ćwiczenia są zrozumiałe dla dzieci w wieku 7–12 lat?",
+      "odpowiedzi": [
+        "Tak",
+        "Raczej tak",
+        "Raczej nie",
+        "Nie",
+        "Trudno powiedzieć"
+      ]
+    },
+    {
+      "pole": "wykorzystanie",
+      "tekst": "Czy widzisz możliwość wykorzystania gry w pracy edukacyjnej?",
+      "odpowiedzi": [
+        "Tak",
+        "Raczej tak",
+        "Raczej nie",
+        "Nie",
+        "Trudno powiedzieć"
+      ]
+    }
   ],
   "pytanie_poprawki": "Co należy poprawić w pierwszej kolejności?",
   "pytanie_uwagi": "Dodatkowe uwagi (opcjonalnie)"

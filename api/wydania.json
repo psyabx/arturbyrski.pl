@@ -6,6 +6,60 @@
   "language": "pl",
   "items": [
     {
+      "id": "ortopotwory-1.5-164",
+      "url": "https://arturbyrski.pl/gry/ortopotwory/#v1.5-164",
+      "title": "Ortopotwory 1.5",
+      "content_text": "• Obóz Przyjaciół: złapane potwory mieszkają w obozie i rosną, gdy dziecko ćwiczy ich wyrazy.\n• Codzienna zabawa z potworem i list z dalszym ciągiem opowieści.\n• Można grać dziewczynką detektywką.\n• Przycisk „Przerwa”: wyjście z misji w każdej chwili i powrót do niej.\n• Biuro z przedmiotami do odkrycia i książkami z obrazkami.\n• Nowa, malowana grafika. Lektor czyta zdanie po zdaniu.\n• Pełna wersja otwiera od razu wszystkie krainy.",
+      "date_published": "2027-01-07T12:00:00+00:00",
+      "image": "https://arturbyrski.pl/img/gry/ortopotwory/okladka.jpg",
+      "tags": [
+        "ortopotwory",
+        "production"
+      ],
+      "_wydanie": {
+        "gra": "ortopotwory",
+        "wersja": "1.5",
+        "kod": 164,
+        "sciezka": "production",
+        "publiczne": true,
+        "notatki": {
+          "pl": [
+            "Obóz Przyjaciół: złapane potwory mieszkają w obozie i rosną, gdy dziecko ćwiczy ich wyrazy.",
+            "Codzienna zabawa z potworem i list z dalszym ciągiem opowieści.",
+            "Można grać dziewczynką detektywką.",
+            "Przycisk „Przerwa”: wyjście z misji w każdej chwili i powrót do niej.",
+            "Biuro z przedmiotami do odkrycia i książkami z obrazkami.",
+            "Nowa, malowana grafika. Lektor czyta zdanie po zdaniu.",
+            "Pełna wersja otwiera od razu wszystkie krainy."
+          ],
+          "en": [
+            "Friends' Camp: caught monsters live in a camp and grow as the child practises their words.",
+            "Daily play with a monster and a letter with the next part of the story.",
+            "Play as a girl detective.",
+            "A “Break” button: leave a mission at any time and come back to it.",
+            "An office with items to discover and picture books.",
+            "New painted art. The narrator reads sentence by sentence.",
+            "The full version opens all lands right away."
+          ]
+        },
+        "zrzuty": [
+          "https://arturbyrski.pl/img/gry/ortopotwory/01-pulapka.jpg",
+          "https://arturbyrski.pl/img/gry/ortopotwory/02-lupa.jpg",
+          "https://arturbyrski.pl/img/gry/ortopotwory/03-dyktando.jpg",
+          "https://arturbyrski.pl/img/gry/ortopotwory/04-oboz.jpg",
+          "https://arturbyrski.pl/img/gry/ortopotwory/05-przyjaciel.jpg",
+          "https://arturbyrski.pl/img/gry/ortopotwory/06-list.jpg",
+          "https://arturbyrski.pl/img/gry/ortopotwory/07-ekran-glowny.jpg",
+          "https://arturbyrski.pl/img/gry/ortopotwory/08-detektywka.jpg",
+          "https://arturbyrski.pl/img/gry/ortopotwory/09-mapa-kanion.jpg",
+          "https://arturbyrski.pl/img/gry/ortopotwory/10-krol.jpg",
+          "https://arturbyrski.pl/img/gry/ortopotwory/11-biuro.jpg",
+          "https://arturbyrski.pl/img/gry/ortopotwory/12-postepy.jpg"
+        ],
+        "google_play": "https://play.google.com/store/apps/details?id=com.psyabx.ortopotwory&utm_source=arturbyrski.pl&utm_medium=strona&utm_campaign=wydania"
+      }
+    },
+    {
       "id": "szlafmyce-1.2.0-151",
       "url": "https://arturbyrski.pl/gry/szlafmyce/#v1.2.0-151",
       "title": "Szlafmyce 1.2.0",
