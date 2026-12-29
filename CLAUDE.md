@@ -33,12 +33,13 @@ jest od razu produkcją (domena z `CNAME`). Szczegóły generatora i danych: `RE
 - **Gry dla dzieci** (Ortopotwory, Szlafmyce): `dane/gry/*.json`, strona główna, `feed.xml`,
   `api/`. Przekaz „bez reklam, bez zbierania danych, offline” zostaje bez zmian. Nie mieszaj
   tu treści dla dorosłych.
-- **River Fly Shop** (gra na PC w produkcji): `dane/gry-pc/river-fly-shop.json`, generator
+- **Brookfly**, dawniej River Fly Shop (gra na PC w produkcji, pełny tytuł „Brookfly: A River Fly Shop”).
+  Slug i adresy zostają `river-fly-shop`, żeby stare linki działały. Dane: `dane/gry-pc/river-fly-shop.json`, generator
   `narzedzia/gry_pc.py`, styl `styl-pc.css`. Adresy: `/gry/river-fly-shop/` (PL) i
   `/en/games/river-fly-shop/` (EN), zgłoszenia `testy/` i `playtest/`, prywatność, RSS,
   ścieżki kampanii `z/<źródło>/` i `from/<źródło>/`.
 
-## Treść River Fly Shop
+## Treść Brookfly
 
 - Tylko to, co naprawdę działa w wersji testowej. Plany idą do listy „W pracy”.
 - Nazwa zawsze jako „tytuł roboczy” (EUIPO niesprawdzone).

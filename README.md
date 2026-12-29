@@ -31,7 +31,7 @@ generuje z nich:
 ### Widoczność w czatach AI: cotygodniowy pomiar
 
 Po co: żeby co tydzień sprawdzić, czy czaty AI z wyszukiwaniem w sieci (Claude, ChatGPT, Gemini, Perplexity)
-wymieniają River Fly Shop i podają arturbyrski.pl jako źródło, oraz czy zmiany na stronie coś w tym poprawiają.
+wymieniają Brookfly (dawniej River Fly Shop) i podają arturbyrski.pl jako źródło, oraz czy zmiany na stronie coś w tym poprawiają.
 
 Narzędzie `narzedzia/widocznosc_ai.py` (sam Python, bez bibliotek) zadaje każdemu czatowi pytania z pliku
 `dane/widocznosc-ai.json`, każde bez kontekstu i domyślnie 3 razy, bo odpowiedzi za każdym razem są trochę inne.
@@ -51,7 +51,7 @@ pomija pliki wyników. Każdy przebieg zawiera:
 | `widocznosc-podsumowanie.json` | liczby z raportu, z którymi porównuje się następny przebieg |
 
 Wskaźniki „czy czat poleca grę” i „czy pisze o niej prawdę” wymagają oceny człowieka, więc program ich nie liczy.
-Przykład: odpowiedź „River Fly Shop to gra w produkcji, ale nie ma jeszcze daty premiery” liczy się automatycznie
+Przykład: odpowiedź „Brookfly to gra w produkcji, ale nie ma jeszcze daty premiery” liczy się automatycznie
 jako wzmianka; to, czy jest to rekomendacja, wpisuje Artur w arkuszu.
 
 **Klucze API** są tylko w zmiennych środowiskowych komputera Artura, nigdy w plikach repozytorium ani w sekretach GitHuba.
@@ -173,7 +173,11 @@ Generator wstawia skrypt między `<!-- statystyki:start -->` a `<!-- statystyki:
 na każdej stronie, także w `index.html` i politykach prywatności. Po zmianie tokenu na `main`
 workflow „Zbuduj stronę” przebuduje strony sam. Wyniki: dash.cloudflare.com → Analytics & Logs → Web Analytics.
 
-## Gry na PC dla dorosłych (River Fly Shop)
+## Gry na PC dla dorosłych (Brookfly, dawniej River Fly Shop)
+
+Od 29.12.2026 gra nazywa się **Brookfly** (pełny tytuł „Brookfly: A River Fly Shop”). Slug i adresy zostają
+`river-fly-shop`, żeby stare linki i wyniki wyszukiwania dalej działały; stara nazwa jest w polu `inne_nazwy`
+(schema.org `alternateName`).
 
 Osobna ścieżka od gier dla dzieci. Dane: `dane/gry-pc/<slug>.json` (opisy PL/EN, mechaniki, galeria,
 dziennik rozwoju). Generator: `narzedzia/gry_pc.py`, uruchamiany przez `python3 narzedzia/strona.py zbuduj`.
@@ -223,7 +227,7 @@ lub wędkarza i opisywać tylko to, co działa w grze.
   "opublikowano": "2026-12-01",
   "zaktualizowano": "2026-12-05",
   "szkic": false,
-  "tytul": "Jak działa wiązanie much w River Fly Shop",
+  "tytul": "Jak działa wiązanie much w Brookfly",
   "opis": "Jedno lub dwa zdania do wyników wyszukiwania i listy artykułów.",
   "tresc": [
     {"h2": "Śródtytuł"},
@@ -249,7 +253,7 @@ YouTube wczytuje się dopiero po kliknięciu, z youtube-nocookie.com, więc samo
 Plakat jest obowiązkowy i lokalny. Film ze zrzutami gry ma domyślnie znaczek „tymczasowa grafika AI” (`"ai": false` go wyłącza). Opcjonalnie: `"mp4_en"` i `"plakat_en"` dają osobny film i plakat dla strony angielskiej (także w danych
 strukturalnych), a `"proporcje": "9:16"` wyświetla film pionowy (domyślnie `"16:9"`).
 
-**Zgłoszenia:** przycisk otwiera e-mail z tematem „River Fly Shop – testy” (EN: „River Fly Shop – playtest”).
+**Zgłoszenia:** przycisk otwiera e-mail z tematem „Brookfly – testy” (EN: „Brookfly – playtest”).
 W Gmailu warto ustawić filtr na oba tematy z jedną etykietą, żeby policzyć zgłoszenia.
 
 ### Źródła ruchu w Cloudflare Web Analytics

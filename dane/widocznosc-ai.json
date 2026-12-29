@@ -1,8 +1,11 @@
 {
-  "_opis": "Pytania i ustawienia cotygodniowego pomiaru widoczności River Fly Shop w czatach AI (narzedzia/widocznosc_ai.py). Ten plik jest publiczny. Wyniki pomiarów nie trafiają do repozytorium.",
+  "_opis": "Pytania i ustawienia cotygodniowego pomiaru widoczności Brookfly (dawniej River Fly Shop) w czatach AI (narzedzia/widocznosc_ai.py). Ten plik jest publiczny. Wyniki pomiarów nie trafiają do repozytorium.",
   "gra": {
-    "nazwa": "River Fly Shop",
+    "nazwa": "Brookfly",
     "warianty": [
+      "Brookfly",
+      "Brook Fly",
+      "Brook-fly",
       "River Fly Shop",
       "RiverFlyShop",
       "River-Fly-Shop",

@@ -272,7 +272,7 @@ details.rodo li, details.rodo p { color: var(--cichy); }
 .maly { font-size: 15px; }
 button.przycisk[disabled] { opacity: 0.6; cursor: wait; }
 
-/* Karta gry dla dorosłych (River Fly Shop) pod grami dla dzieci: wyraźnie oddzielona, bez obrazka. */
+/* Karta gry dla dorosłych (Brookfly) pod grami dla dzieci: wyraźnie oddzielona, bez obrazka. */
 .inny-projekt {
   margin-top: 28px;
   padding: 16px 20px;

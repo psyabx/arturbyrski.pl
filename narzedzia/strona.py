@@ -34,7 +34,7 @@ from email.utils import format_datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import gry_pc  # noqa: E402  (strony gier na PC, np. River Fly Shop)
+import gry_pc  # noqa: E402  (strony gier na PC, np. Brookfly)
 
 KORZEN = Path(__file__).resolve().parent.parent
 DANE = KORZEN / "dane" / "gry"
@@ -248,7 +248,7 @@ def _tytul_i_opis(plik: Path) -> tuple[str, str]:
 
 def llms(adresy: list[str]) -> str:
     """llms.txt (format llmstxt.org): opis serwisu i strony z sitemap.xml z ich tytułami i opisami."""
-    grupy: dict[str, list[str]] = {"River Fly Shop (gra na PC)": [], "Gry dla dzieci": [],
+    grupy: dict[str, list[str]] = {"Brookfly (gra na PC)": [], "Gry dla dzieci": [],
                                    "Ortografia": [], "Firma i prywatność": []}
     for url in adresy:
         sciezka = url.removeprefix(ADRES + "/")
@@ -258,7 +258,7 @@ def llms(adresy: list[str]) -> str:
         tytul, opis = _tytul_i_opis(plik)
         linia = f"- [{tytul}]({url})" + (f": {opis}" if opis else "")
         if "river-fly-shop" in sciezka:
-            grupy["River Fly Shop (gra na PC)"].append(linia)
+            grupy["Brookfly (gra na PC)"].append(linia)
         elif sciezka.startswith("ortografia/"):
             grupy["Ortografia"].append(linia)
         elif sciezka.startswith("gry/") and sciezka != "gry/":

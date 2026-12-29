@@ -1,4 +1,4 @@
-"""Strony gier na PC dla dorosłych (np. River Fly Shop) z dane/gry-pc/<slug>.json.
+"""Strony gier na PC dla dorosłych (np. Brookfly, dawniej River Fly Shop) z dane/gry-pc/<slug>.json.
 
 Osobna ścieżka od gier dla dzieci: te gry nie trafiają do kart na stronie głównej,
 do api/gry.json, api/wydania.json ani do feed.xml. Każda ma własne strony PL i EN:
@@ -296,13 +296,13 @@ def przycisk_steam(gra: dict, jezyk: str) -> str:
 def mailto(gra: dict, jezyk: str) -> str:
     if jezyk == "pl":
         temat = f"{gra['nazwa']} – testy"
-        tresc = ("Cześć,\n\nchcę zgłosić się do testów River Fly Shop.\n\n"
+        tresc = ("Cześć,\n\nchcę zgłosić się do testów " + gra["nazwa"] + ".\n\n"
                  "Pytania nieobowiązkowe:\n"
                  "Jak łowię (muszkarz / inna metoda / nie łowię): \n"
                  "Mam komputer z Windows (tak / nie): \n")
     else:
         temat = f"{gra['nazwa']} – playtest"
-        tresc = ("Hi,\n\nI would like to sign up for the River Fly Shop playtest.\n\n"
+        tresc = ("Hi,\n\nI would like to sign up for the " + gra["nazwa"] + " playtest.\n\n"
                  "Optional questions:\n"
                  "How I fish (fly fishing / other methods / I don't fish): \n"
                  "I have a Windows PC (yes / no): \n")
@@ -435,6 +435,7 @@ def dane_gry(gra: dict, jezyk: str) -> dict:
         "@type": "VideoGame",
         "@id": strona + "#gra",
         "name": gra["nazwa"],
+        **({"alternateName": gra["inne_nazwy"]} if gra.get("inne_nazwy") else {}),
         "url": strona,
         "description": t["seo_opis"],
         "inLanguage": ["pl", "en"],
@@ -948,7 +949,7 @@ def strona_wszystkich_gier(gry_dzieci: list[dict], gry_pc: list[dict], pasek_htm
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wszystkie gry · Artur Byrski Link Technologies</title>
-<meta name="description" content="Gry niezależnego twórcy Artura Byrskiego: spokojne gry na telefon dla dzieci (Ortopotwory, Szlafmyce) i River Fly Shop, gra na PC dla dorosłych w produkcji.">
+<meta name="description" content="Gry niezależnego twórcy Artura Byrskiego: spokojne gry na telefon dla dzieci (Ortopotwory, Szlafmyce) i Brookfly, gra na PC dla dorosłych w produkcji.">
 <link rel="canonical" href="{url("gry/")}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
