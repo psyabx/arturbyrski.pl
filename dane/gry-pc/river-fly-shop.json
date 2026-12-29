@@ -1,6 +1,7 @@
 {
   "slug": "river-fly-shop",
-  "nazwa": "River Fly Shop",
+  "nazwa": "Brookfly",
+  "inne_nazwy": ["Brookfly: A River Fly Shop", "River Fly Shop"],
   "tytul_roboczy": true,
   "platforma": "PC (Windows)",
   "steam_app_id": null,
@@ -35,7 +36,7 @@
   "obraz_udostepniania": "img/gry/river-fly-shop/kapsula.jpg",
   "teksty": {
     "pl": {
-      "seo_tytul": "River Fly Shop: gra o wędkarstwie muchowym na PC",
+      "seo_tytul": "Brookfly: gra o wędkarstwie muchowym na PC",
       "seo_opis": "Spokojna gra wędkarska o wędkarstwie muchowym na PC: łowienie na muchę na Skawie i Sanie, wiązanie much i sklep muszkarski. W produkcji, zapisy na testy.",
       "podtytul": "Sklep muchowy nad rzeką. Gra na PC w produkcji.",
       "tytul_roboczy": "tytuł roboczy",
@@ -109,7 +110,7 @@
       "dziennik_wstep": "Co nowego można robić w grze, od najnowszych zmian.",
       "testy_tytul": "Chcesz zagrać przed premierą?",
       "testy": "Szukam osób do przyszłych testów: muszkarzy, wędkarzy i graczy, którzy lubią spokojne symulatory. Potrzebny będzie komputer z Windows. Zgłoszenie to jeden e-mail.",
-      "nazwa_uwaga": "River Fly Shop to tytuł roboczy i może się jeszcze zmienić.",
+      "nazwa_uwaga": "Brookfly, w pełnym brzmieniu Brookfly: A River Fly Shop, to tytuł roboczy i może się jeszcze zmienić. Wcześniej gra nazywała się River Fly Shop.",
       "menu": [
         "O grze",
         "Mechaniki",
@@ -143,13 +144,13 @@
       ],
       "wideo_tytul": "Film z gry",
       "wideo_opis": "Krótki film z wersji roboczej gry.",
-      "wideo_nazwa": "River Fly Shop: krótki film z wersji roboczej gry o łowieniu na muchę",
+      "wideo_nazwa": "Brookfly: krótki film z wersji roboczej gry o łowieniu na muchę",
       "wideo_youtube": "Odtwórz na YouTube",
       "wideo_zgoda": "Po kliknięciu film wczyta się z YouTube (youtube-nocookie.com).",
       "gatunek": "gra o wędkarstwie muchowym na PC"
     },
     "en": {
-      "seo_tytul": "River Fly Shop: fly fishing game and simulator for PC",
+      "seo_tytul": "Brookfly: A River Fly Shop, a fly fishing game for PC",
       "seo_opis": "A calm fly fishing game for PC: dry fly, euro nymphing and streamer on Polish rivers, fly tying and a fly shop. In development, playtest sign-ups open.",
       "podtytul": "A fly shop by the river. A PC game in development.",
       "tytul_roboczy": "working title",
@@ -223,7 +224,7 @@
       "dziennik_wstep": "What's new in the game, latest changes first.",
       "testy_tytul": "Want to play before release?",
       "testy": "I am looking for future playtesters: fly anglers, anglers and players who enjoy calm simulation games. You will need a Windows PC. Signing up takes one email.",
-      "nazwa_uwaga": "River Fly Shop is a working title and may still change.",
+      "nazwa_uwaga": "Brookfly, in full Brookfly: A River Fly Shop, is a working title and may still change. The game was previously called River Fly Shop.",
       "menu": [
         "About",
         "Features",
@@ -257,7 +258,7 @@
       ],
       "wideo_tytul": "Gameplay video",
       "wideo_opis": "A short video from the work-in-progress build.",
-      "wideo_nazwa": "River Fly Shop: short gameplay video from the work-in-progress fly fishing game",
+      "wideo_nazwa": "Brookfly: short gameplay video from the work-in-progress fly fishing game",
       "wideo_youtube": "Play on YouTube",
       "wideo_zgoda": "Clicking loads the video from YouTube (youtube-nocookie.com).",
       "gatunek": "a fly fishing game for PC"

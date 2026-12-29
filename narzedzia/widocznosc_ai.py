@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mierzy, czy czaty AI z wyszukiwaniem w sieci znają grę River Fly Shop i cytują arturbyrski.pl.
+"""Mierzy, czy czaty AI z wyszukiwaniem w sieci znają grę Brookfly (dawniej River Fly Shop) i cytują arturbyrski.pl.
 
 Zadaje te same pytania (dane/widocznosc-ai.json) czatom Anthropic, OpenAI, Google Gemini i Perplexity,
 każde bez kontekstu i kilka razy, bo odpowiedzi nie są powtarzalne. Zapisuje surowe odpowiedzi (JSONL)

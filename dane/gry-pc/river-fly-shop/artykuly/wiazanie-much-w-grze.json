@@ -4,10 +4,10 @@
   "para": "fly-tying-game",
   "opublikowano": "2026-12-21",
   "szkic": false,
-  "tytul": "Wiązanie much w grze: imadło, przepisy i sklep w River Fly Shop",
-  "opis": "Jak wygląda wiązanie much w River Fly Shop: imadło w 3D, przepisy krok po kroku, materiały w szufladach i muchy, o które pytają klienci sklepu.",
+  "tytul": "Wiązanie much w grze: imadło, przepisy i sklep w Brookfly",
+  "opis": "Jak wygląda wiązanie much w Brookfly: imadło w 3D, przepisy krok po kroku, materiały w szufladach i muchy, o które pytają klienci sklepu.",
   "tresc": [
-    {"p": "Wiązanie much to dla wielu muszkarzy połowa przyjemności z łowienia. Zimowe wieczory przy imadle, szukanie wzoru, który zadziała na konkretnej wodzie, i radość z ryby złowionej na własną muchę. W grach wędkarskich ta część zwykle znika albo zamienia się w zakup gotowej muchy w menu. W River Fly Shop imadło jest jednym z trzech filarów gry."},
+    {"p": "Wiązanie much to dla wielu muszkarzy połowa przyjemności z łowienia. Zimowe wieczory przy imadle, szukanie wzoru, który zadziała na konkretnej wodzie, i radość z ryby złowionej na własną muchę. W grach wędkarskich ta część zwykle znika albo zamienia się w zakup gotowej muchy w menu. W Brookfly imadło jest jednym z trzech filarów gry."},
     {"obraz": "imadlo"},
     {"h2": "Jak wiąże się muchy w grze"},
     {"p": "Wieczorem siadasz przy imadle i wiążesz muchę według przepisu, krok po kroku: haczyk, główka, ogonek, odwłok, tułów. Mucha powstaje w 3D na Twoich oczach. Materiały leżą w szufladach podzielonych na działy, tak jak na prawdziwym stole muszkarskim: haczyki, główki, pióra, sierść i dubbing, nici, druty i syntetyki."},
@@ -19,6 +19,6 @@
     {"p": "Muchy z imadła zabierasz nad Skawę i San. Owady nad wodą możesz złapać siatką, żeby sprawdzić, co się właśnie roi, i dobrać do tego muchę. Łowisz pięcioma metodami: na suchą muchę, krótką nimfę, suchą muchę z nimfą na skoku, mokrą muchę i streamera."},
     {"h2": "Dla kogo jest wiązanie much w grze"},
     {"lista": ["Dla muszkarzy, którzy wiążą muchy i chcą zobaczyć znane wzory w grze.", "Dla osób, które dopiero chcą zacząć: przepisy prowadzą krok po kroku i tłumaczą, do czego służy każdy materiał.", "Dla graczy, którzy lubią spokojne gry o rzemiośle i prowadzeniu sklepu."]},
-    {"p": "River Fly Shop jest w produkcji. Jest grywalna wersja testowa na Windows, a do przyszłych testów można zgłosić się jednym e-mailem."}
+    {"p": "Brookfly jest w produkcji. Jest grywalna wersja testowa na Windows, a do przyszłych testów można zgłosić się jednym e-mailem."}
   ]
 }

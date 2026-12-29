@@ -26,6 +26,16 @@ class Wzmianki(unittest.TestCase):
                 self.assertTrue(wynik["wzmianka"])
                 self.assertFalse(wynik["rozmyta"])
 
+    def test_nowa_nazwa_brookfly(self):
+        for tekst in ["Polecam Brookfly.", "brookfly", "Brookfly: A River Fly Shop", "Brook Fly (PC)", "BROOK-FLY"]:
+            with self.subTest(tekst=tekst):
+                wynik = w.wykryj_wzmianke(tekst, GRA)
+                self.assertTrue(wynik["wzmianka"])
+                self.assertFalse(wynik["rozmyta"])
+        for tekst in ["Brookflyer", "brook trout fly"]:
+            with self.subTest(tekst=tekst):
+                self.assertFalse(w.wykryj_wzmianke(tekst, GRA)["wzmianka"])
+
     def test_bledna_nazwa_to_nie_wzmianka(self):
         for tekst in ["River Fly Fishing to gra...", "Fly Fishing Shop Simulator", "a river, fly shops nearby",
                       "deliver fly shop", "River Fly Shopping"]:
