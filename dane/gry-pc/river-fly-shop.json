@@ -1,7 +1,10 @@
 {
   "slug": "river-fly-shop",
   "nazwa": "Brookfly",
-  "inne_nazwy": ["Brookfly: A River Fly Shop", "River Fly Shop"],
+  "inne_nazwy": [
+    "Brookfly: A River Fly Shop",
+    "River Fly Shop"
+  ],
   "tytul_roboczy": true,
   "platforma": "PC (Windows)",
   "steam_app_id": null,
@@ -94,6 +97,10 @@
           "Nie. Gra powstaje z myślą o muszkarzach, ale też o wędkarzach łowiących innymi metodami i o graczach, którzy lubią spokojne symulatory. Nad wodą pomagają podpowiedzi, które można wyłączyć, a samouczek dla osób zaczynających z muchą jest jeszcze w pracy."
         ],
         [
+          "Czym Brookfly różni się od innych gier wędkarskich?",
+          "Łączy trzy rzeczy: łowienie na muchę w 3D, wiązanie much przy imadle i prowadzenie małego sklepu muchowego. Łowiska są wzorowane na prawdziwych odcinkach Skawy i Sanu, a klienci sklepu pytają, na co łowić w danych warunkach."
+        ],
+        [
           "Na jakich rzekach się łowi i jakie ryby można złowić?",
           "W wersji testowej są dwa łowiska wzorowane na prawdziwych rzekach: Skawa w Witanowicach i San na odcinku Bachlawa od ławeczki. Pływają tu pstrągi potokowe, lipienie, klenie i świnki, a w jednym miejscu na Sanie czasem także głowacica."
         ],
@@ -104,6 +111,10 @@
         [
           "Kiedy i na czym można zagrać?",
           "Gra jest w produkcji i nie ma jeszcze daty premiery. Jest grywalna wersja testowa na komputery z Windows, na razie sprawdzana w zamkniętym gronie. Do przyszłych testów można zgłosić się jednym e-mailem."
+        ],
+        [
+          "Czy Brookfly to ta sama gra co River Fly Shop?",
+          "Tak. Brookfly, w pełnym brzmieniu Brookfly: A River Fly Shop, to nowa nazwa gry, która wcześniej nazywała się River Fly Shop. Gra, twórca i adres strony pozostały te same. Grę tworzy Artur Byrski, polski programista i muszkarz."
         ]
       ],
       "dziennik_tytul": "Dziennik rozwoju",
@@ -208,6 +219,10 @@
           "No. It is made for fly anglers, but also for anglers who fish other methods and for players who enjoy calm simulation games. By the water you get hints that can be turned off, and a tutorial for people new to fly fishing is still in the works."
         ],
         [
+          "How is Brookfly different from other fishing games?",
+          "It combines three things: 3D fly fishing, fly tying at the vise and running a small fly shop. The waters are modelled on real stretches of the Skawa and San rivers in Poland, and shop customers ask what to fish in the current conditions."
+        ],
+        [
           "Which rivers can you fish and what can you catch?",
           "The test build has two waters modelled on real rivers in Poland: the Skawa at Witanowice and the San on the Bachlawa stretch by the bench. They hold brown trout, grayling, chub and nase, and in one spot on the San, sometimes, a huchen."
         ],
@@ -218,6 +233,10 @@
         [
           "When and on what can I play?",
           "The game is in development and has no release date yet. There is a playable test build for Windows PCs, currently tested by a small closed group. You can sign up for future playtests with one email."
+        ],
+        [
+          "Is Brookfly the same game as River Fly Shop?",
+          "Yes. Brookfly, in full Brookfly: A River Fly Shop, is the new name of the game previously called River Fly Shop. The game, the developer and the page address stay the same. The game is made by Artur Byrski, a Polish software developer and fly angler."
         ]
       ],
       "dziennik_tytul": "Development log",

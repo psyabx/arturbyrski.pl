@@ -826,7 +826,8 @@ def strona_artykulu(gra: dict, a: dict, blok_stat: str) -> str:
         pl, en = (a, para) if jezyk == "pl" else (para, a)
         alternatywy_ = {"pl": url(adres_artykulu(gra, pl)), "en": url(adres_artykulu(gra, en)),
                         "x-default": url(adres_artykulu(gra, en))}
-    glowa = head(gra, jezyk, f'{a["tytul"]} · {gra["nazwa"]}', a["opis"], kanoniczny, alternatywy_,
+    tytul_strony = a["tytul"] if gra["nazwa"] in a["tytul"] else f'{a["tytul"]} · {gra["nazwa"]}'
+    glowa = head(gra, jezyk, tytul_strony, a["opis"], kanoniczny, alternatywy_,
                  dane=dane_artykulu(gra, a))
     podpis = f'<p>{e(zdanie_o_tworcy(gra, jezyk))}</p>' if gra.get("tworca") else ""
     return f"""{glowa}
