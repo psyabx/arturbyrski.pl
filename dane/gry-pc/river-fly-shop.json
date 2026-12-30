@@ -469,6 +469,42 @@
   ],
   "dziennik": [
     {
+      "data": "2026-12-18",
+      "obraz": "zdjecie-ryby",
+      "tytul": {
+        "pl": "Mending ruchem myszy, statystyki i lepsze zdjęcie ryby",
+        "en": "Mending with the mouse, player stats and a better fish photo"
+      },
+      "tekst": {
+        "pl": "Mending możesz zrobić ruchem myszy: łuk kursorem przerzuca sznur w górę albo w dół nurtu, a wędka idzie za kursorem. W spływie szczytówka prowadzi sznur, luz układa się łukiem na wodzie, a wędkarz patrzy za muchą. Dłonie trzymają wędkę i sznur jak u muszkarza, a rzut do tyłu kończy się dłonią przy uchu. Przy podbieraniu kamera nie ucieka pod wodę, a ryba na zdjęciu leży bokiem w podbieraku. Haczyk w imadle i nad wodą ma zadzior i oczko skierowane w dół, jak prawdziwy. Reputacja sklepu jest zawsze widoczna na pasku, a w nowym oknie statystyk sprawdzisz swoje wyniki.",
+        "en": "You can now mend with the mouse: an arc of the cursor flips the line upstream or downstream, and the rod follows the cursor. During the drift the rod tip leads the line, slack lies in a curve on the water and the angler watches the fly. The hands hold the rod and line the way a fly angler does, and the back cast ends with the hand by the ear. When you land a fish the camera no longer dips underwater, and the fish lies on its side in the net for the photo. The hook at the vise and by the water has a barb and a down eye, like a real one. The shop's reputation is always shown on the top bar, and a new stats window shows how you are doing."
+      }
+    },
+    {
+      "data": "2026-12-14",
+      "obraz": null,
+      "tytul": {
+        "pl": "Trzy poziomy trudności i nazwy złapanych owadów",
+        "en": "Three difficulty levels and names for the insects you catch"
+      },
+      "tekst": {
+        "pl": "Przed grą wybierasz poziom: Łatwy, Średni albo Trudny. Od poziomu zależy, jak chętnie biorą ryby, gdy mucha pasuje do warunków. Owad złapany siatką nad wodą od razu dostaje nazwę, więc wiesz, co się roi i jaką muchę założyć. Rybę czasem skusi też podobna mucha, a agresywne gatunki dają się sprowokować. Gdy ryba odmówi, gra podpowiada słowami, co było nie tak, a w notatniku zapisujesz, jak ryby żerowały danego dnia.",
+        "en": "Before you play you pick a level: Easy, Medium or Hard. It decides how willingly fish take when your fly suits the conditions. An insect caught in your net over the water now shows its name, so you know what is hatching and which fly to tie on. A similar fly can sometimes fool a fish too, and aggressive species can be provoked. When a fish refuses, the game tells you in words what went wrong, and your notebook records how the fish were feeding that day."
+      }
+    },
+    {
+      "data": "2026-12-02",
+      "obraz": "skawa-po-rzucie",
+      "tytul": {
+        "pl": "Mending w obie strony, delikatne branie i hol przy kamieniach",
+        "en": "Mending both ways, gentle takes and playing fish around boulders"
+      },
+      "tekst": {
+        "pl": "Mending działa w górę i w dół nurtu, a jego siła zależy od tego, jak długo przytrzymasz przycisk. Doszedł rzut z przełożeniem. Ryby płoszy też cień sznura, a na Skawie zmieniają miejsca w ciągu dnia. Na suchą muchę ryba bierze delikatnie, zasysając ją czubkiem pyska; lipień i świnka wychylają przy tym głowę, a chlapnięcie zdarza się głównie przy chruścikach, jętce majowej i w szybkim nurcie. W holu możesz chodzić i podebrać rybę spacją, nawet gdy stoisz kilka metrów od wody. Ryba trzyma się nad dnem i opływa kamienie, o które może przetrzeć przypon. Wzgórza nad Skawą i ławeczka powstały z prawdziwych zdjęć, a kolory dna z otoczaków Skawy.",
+        "en": "Mending now works upstream and downstream, and its strength depends on how long you hold the button. The reach cast is in too. The shadow of your line can also spook fish, and on the Skawa fish change spots during the day. On a dry fly the take is gentle, with the fish sipping the fly with the tip of its mouth; grayling and nase lift their heads, and splashy rises happen mostly with caddis, mayflies and in fast water. While playing a fish you can walk and land it with the space bar, even when you stand a few metres from the water. The fish stays near the bottom and swims around boulders, which can fray your tippet. The hills above the Skawa and the bench were made from real photos, and the riverbed colours come from Skawa cobbles."
+      }
+    },
+    {
       "data": "2026-11-29",
       "obraz": "podbierak-z-reki",
       "tytul": {
